@@ -1,0 +1,815 @@
+{
+ "fetched": "2026-12-03",
+ "note": "Logos fetched from each company's own site (or Wikimedia Commons via Wikidata P154 where noted); none drawn or recreated. Trademarks belong to their owners.",
+ "logos": {
+  "acr": {
+   "name": "Grupo ACR",
+   "file": "assets/logos/acr.png",
+   "source_url": "https://acr.es/wp-content/uploads/2021/06/logo-acr.png",
+   "found_on": "https://acr.es/",
+   "kind": "img",
+   "fetched": "2026-12-03",
+   "shown_on_dark_chip": false
+  },
+  "aea": {
+   "name": "Asociación Española del Aluminio",
+   "file": "assets/logos/aea.png",
+   "source_url": "https://www.asoc-aluminio.es/sites/default/files/aea-logo-blanco.png",
+   "found_on": "https://www.asoc-aluminio.es/",
+   "kind": "img-header",
+   "fetched": "2026-12-03",
+   "shown_on_dark_chip": true
+  },
+  "agc": {
+   "name": "AGC",
+   "file": "assets/logos/agc.svg",
+   "source_url": "https://www.agc-glass.eu/themes/agc/logo.svg",
+   "found_on": "https://www.agc-glass.eu/en",
+   "kind": "img-header",
+   "fetched": "2026-12-03",
+   "shown_on_dark_chip": false
+  },
+  "akzonobel": {
+   "name": "AkzoNobel",
+   "file": "assets/logos/akzonobel.png",
+   "source_url": "https://images.akzonobel.com/akzonobel-corporate/global/en/brand-overview/logos-for-homepage/akzonobel-wordmark.gif?impolicy=.auto&imwidth=73",
+   "found_on": "https://www.akzonobel.com/en",
+   "kind": "img-header",
+   "fetched": "2026-12-03",
+   "shown_on_dark_chip": false
+  },
+  "alcoa": {
+   "name": "Alcoa",
+   "file": "assets/logos/alcoa.png",
+   "source_url": "https://www.alcoa.com/apple-touch-icon-152x152-precomposed.png",
+   "found_on": "https://www.alcoa.com/global/en/home/",
+   "kind": "apple",
+   "fetched": "2026-12-03",
+   "shown_on_dark_chip": false
+  },
+  "alucogodi": {
+   "name": "Taller Aluco Godi",
+   "file": "assets/logos/alucogodi.png",
+   "source_url": "https://alucogodi.es/wp-content/uploads/2020/10/cropped-IMAGEN-DE-PERFIL-1-192x192.jpg",
+   "found_on": "https://alucogodi.es/",
+   "kind": "icon",
+   "fetched": "2026-12-03",
+   "shown_on_dark_chip": false
+  },
+  "alueuropa": {
+   "name": "Alueuropa",
+   "file": "assets/logos/alueuropa.svg",
+   "source_url": "https://alueuropa.com/wp-content/uploads/2025/09/alueuropa-logo-sticky.svg",
+   "found_on": "https://alueuropa.com/en/",
+   "kind": "img-header",
+   "fetched": "2026-12-03",
+   "shown_on_dark_chip": false
+  },
+  "aluk": {
+   "name": "AluK",
+   "file": "assets/logos/aluk.png",
+   "source_url": "https://www.aluk.com/favicon.png",
+   "found_on": "https://www.aluk.com/",
+   "kind": "icon",
+   "fetched": "2026-12-03",
+   "shown_on_dark_chip": false
+  },
+  "alumil": {
+   "name": "Alumil",
+   "file": "assets/logos/alumil.svg",
+   "source_url": "https://www.alumil.com/ResourcePackages/Alumil/assets/dist/images/logo.svg",
+   "found_on": "https://www.alumil.com/",
+   "kind": "img",
+   "fetched": "2026-12-03",
+   "shown_on_dark_chip": false
+  },
+  "alumisan": {
+   "name": "Alumisan",
+   "file": "assets/logos/alumisan.png",
+   "source_url": "https://alumisan.com/wp-content/uploads/2024/01/grupoalumisan-logo.png",
+   "found_on": "https://alumisan.com/",
+   "kind": "img-header",
+   "fetched": "2026-12-03",
+   "shown_on_dark_chip": false
+  },
+  "asefave": {
+   "name": "ASEFAVE",
+   "file": "assets/logos/asefave.svg",
+   "source_url": "https://www.asefave.org/archivos/elementor_library/6970/logo-asefave.svg",
+   "found_on": "https://www.asefave.org/",
+   "kind": "img-header",
+   "fetched": "2026-12-03",
+   "shown_on_dark_chip": false
+  },
+  "asoven": {
+   "name": "ASOVEN",
+   "file": "assets/logos/asoven.svg",
+   "source_url": "https://asoven.com/wp-content/uploads/2026/11/logo-asoven-color.svg",
+   "found_on": "https://asoven.com/",
+   "kind": "img-header",
+   "fetched": "2026-12-03",
+   "shown_on_dark_chip": false
+  },
+  "baux": {
+   "name": "Baux",
+   "file": "assets/logos/baux.png",
+   "source_url": "https://www.baux.es/img/touch-icon.png",
+   "found_on": "https://www.baux.es/",
+   "kind": "apple",
+   "fetched": "2026-12-03",
+   "shown_on_dark_chip": false
+  },
+  "bde": {
+   "name": "Banco de España",
+   "file": "assets/logos/bde.png",
+   "source_url": "https://www.bde.es/f/webbde/img/logo_bde.gif",
+   "found_on": "https://www.bde.es/wbe/es/",
+   "kind": "jsonld",
+   "fetched": "2026-12-03",
+   "shown_on_dark_chip": false
+  },
+  "cobra": {
+   "name": "Grupo Cobra",
+   "file": "assets/logos/cobra.png",
+   "source_url": "https://www.grupocobra.com/wp-content/uploads/logo_grupocobra_white.png",
+   "found_on": "https://www.grupocobra.com/",
+   "kind": "img-header",
+   "fetched": "2026-12-03",
+   "shown_on_dark_chip": true
+  },
+  "comsa": {
+   "name": "COMSA",
+   "file": "assets/logos/comsa.svg",
+   "source_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Logo%20COMSA%20Corporacion.svg",
+   "found_on": "commons.wikimedia.org",
+   "kind": "wikidata",
+   "fetched": "2026-12-03",
+   "shown_on_dark_chip": false
+  },
+  "copcisa": {
+   "name": "Copcisa",
+   "file": "assets/logos/copcisa.svg",
+   "source_url": "https://www.copcisa.com/img/COPCISA_marco_azul.svg",
+   "found_on": "https://www.copcisa.com/es/",
+   "kind": "img-header",
+   "fetched": "2026-12-03",
+   "shown_on_dark_chip": false
+  },
+  "cortizo": {
+   "name": "Cortizo",
+   "file": "assets/logos/cortizo.svg",
+   "source_url": "https://www.cortizo.com:443/recursos/cortizofrontend2017/images/logo.svg",
+   "found_on": "https://www.cortizo.com/",
+   "kind": "img",
+   "fetched": "2026-12-03",
+   "shown_on_dark_chip": false
+  },
+  "cype": {
+   "name": "CYPE",
+   "file": "assets/logos/cype.png",
+   "source_url": "https://info.cype.com/wp-content/uploads/2021/03/CYPE-Logo_200px.png",
+   "found_on": "https://info.cype.com/en/",
+   "kind": "jsonld",
+   "fetched": "2026-12-03",
+   "shown_on_dark_chip": false
+  },
+  "ecb": {
+   "name": "ECB",
+   "file": "assets/logos/ecb.svg",
+   "source_url": "https://www.ecb.europa.eu/shared/img/logos_mobile/ECB_Eurosystem_OneLineLogo_Mobile_EN.svg",
+   "found_on": "https://www.ecb.europa.eu/home/html/index.en.html",
+   "kind": "img-header",
+   "fetched": "2026-12-03",
+   "shown_on_dark_chip": false
+  },
+  "eiffage": {
+   "name": "Eiffage",
+   "file": "assets/logos/eiffage.svg",
+   "source_url": "https://www.eiffage.com/files/live/sites/eiffagev2/files/Home/logo-eiffage.svg",
+   "found_on": "https://www.eiffage.com/",
+   "kind": "jsonld",
+   "fetched": "2026-12-03",
+   "shown_on_dark_chip": false
+  },
+  "elcorteingles": {
+   "name": "El Corte Inglés",
+   "file": "assets/logos/elcorteingles.svg",
+   "source_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Logo_Corte_Ingl%C3%A9s.svg",
+   "found_on": "commons.wikimedia.org (via Wikidata logo property)",
+   "kind": "wikidata",
+   "fetched": "2026-12-03",
+   "shown_on_dark_chip": false
+  },
+  "elumatec": {
+   "name": "elumatec",
+   "file": "assets/logos/elumatec.svg",
+   "source_url": "https://www.elumatec.com/images/template/elumatec-logo-orange.svg",
+   "found_on": "https://www.elumatec.com/en/home",
+   "kind": "jsonld",
+   "fetched": "2026-12-03",
+   "shown_on_dark_chip": false
+  },
+  "elval": {
+   "name": "Elval Colour",
+   "file": "assets/logos/elval.png",
+   "source_url": "https://www.elval-colour.com/img//icons/elval-colour-facades-aluminium-logo2.png",
+   "found_on": "https://www.elval-colour.com/en/home",
+   "kind": "jsonld",
+   "fetched": "2026-12-03",
+   "shown_on_dark_chip": false
+  },
+  "ermaksan": {
+   "name": "Ermaksan",
+   "file": "assets/logos/ermaksan.png",
+   "source_url": "https://www.ermaksan.com.tr/content/assets/images/logo/logo-dark.png",
+   "found_on": "https://www.ermaksan.com.tr/",
+   "kind": "img-header",
+   "fetched": "2026-12-03",
+   "shown_on_dark_chip": false
+  },
+  "espirea": {
+   "name": "Espirea",
+   "file": "assets/logos/espirea.png",
+   "source_url": "https://espirea.com/wp-content/uploads/2024/05/cropped-Logo-espirea-ok_RED.png",
+   "found_on": "https://espirea.com/",
+   "kind": "jsonld",
+   "fetched": "2026-12-03",
+   "shown_on_dark_chip": false
+  },
+  "euroWindoor": {
+   "name": "EuroWindoor",
+   "file": "assets/logos/euroWindoor.svg",
+   "source_url": "https://www.eurowindoor.eu/wp-content/uploads/2023/02/eurowindoor_logo.svg",
+   "found_on": "https://www.eurowindoor.eu/",
+   "kind": "jsonld",
+   "fetched": "2026-12-03",
+   "shown_on_dark_chip": false
+  },
+  "europeanaluminium": {
+   "name": "European Aluminium",
+   "file": "assets/logos/europeanaluminium.svg",
+   "source_url": "https://european-aluminium.eu/wp-content/uploads/2022/09/2022_rgb_EUALU_logo.svg",
+   "found_on": "https://european-aluminium.eu/",
+   "kind": "img-header",
+   "fetched": "2026-12-03",
+   "shown_on_dark_chip": false
+  },
+  "eurostat": {
+   "name": "Eurostat",
+   "file": "assets/logos/eurostat.png",
+   "source_url": "https://ec.europa.eu/eurostat/o/estat-theme/images/logo/4x3.png",
+   "found_on": "https://ec.europa.eu/eurostat",
+   "kind": "jsonld",
+   "fetched": "2026-12-03",
+   "shown_on_dark_chip": false
+  },
+  "exlabesa": {
+   "name": "Exlabesa",
+   "file": "assets/logos/exlabesa.svg",
+   "source_url": "https://exlabesa.com/wp-content/uploads/2023/02/logo_exlabesa_dark.svg",
+   "found_on": "https://exlabesa.com/es/",
+   "kind": "img-header",
+   "fetched": "2026-12-03",
+   "shown_on_dark_chip": false
+  },
+  "extrugasa": {
+   "name": "Extrugasa",
+   "file": "assets/logos/extrugasa.svg",
+   "source_url": "https://www.extrugasa.com/wp-content/uploads/2026/08/logo_extrugasa.svg",
+   "found_on": "https://www.extrugasa.com/en/home-2/",
+   "kind": "img",
+   "fetched": "2026-12-03",
+   "shown_on_dark_chip": false
+  },
+  "forterro": {
+   "name": "Forterro (Logikal)",
+   "file": "assets/logos/forterro.png",
+   "source_url": "https://www.forterro.com/sites/forterro/favicon/apple-touch-icon.png?v2",
+   "found_on": "https://www.forterro.com/en",
+   "kind": "apple",
+   "fetched": "2026-12-03",
+   "shown_on_dark_chip": false
+  },
+  "fundae": {
+   "name": "FUNDAE",
+   "file": "assets/logos/fundae.svg",
+   "source_url": "https://www.fundae.es/ResourcePackages/Fundae/assets/dist/images/logo_fundae.svg",
+   "found_on": "https://www.fundae.es/",
+   "kind": "img-header",
+   "fetched": "2026-12-03",
+   "shown_on_dark_chip": false
+  },
+  "giesse": {
+   "name": "Giesse",
+   "file": "assets/logos/giesse.png",
+   "source_url": "https://www.giesse.it/wp-content/themes/giesse/assets/images/logo-giesse-verde@3x.png",
+   "found_on": "https://www.giesse.it/",
+   "kind": "img-header",
+   "fetched": "2026-12-03",
+   "shown_on_dark_chip": false
+  },
+  "grulop": {
+   "name": "Grulop",
+   "file": "assets/logos/grulop.svg",
+   "source_url": "https://grulop.com/wp-content/uploads/2026/01/logotipo-grulop.svg",
+   "found_on": "https://grulop.com/",
+   "kind": "jsonld",
+   "fetched": "2026-12-03",
+   "shown_on_dark_chip": false
+  },
+  "gu": {
+   "name": "GU",
+   "file": "assets/logos/gu.svg",
+   "source_url": "https://www.g-u.com/Medien%20intern/Webabbildungen/Logos/Systemmarkenlogos/GU%20Baubeschl%C3%A4ge/gu-baubeschlaege-logo-stickyleiste.svg",
+   "found_on": "https://www.g-u.com/de-de",
+   "kind": "img-header",
+   "fetched": "2026-12-03",
+   "shown_on_dark_chip": false
+  },
+  "guardian": {
+   "name": "Guardian Glass",
+   "file": "assets/logos/guardian.png",
+   "source_url": "https://www.guardianglass.com/content/dam/guardianindustriesholdings/icons/india/Guardian_Glass_Master_Logo_Landscape_Blue_RGB@3x.png.transform/rendition-470-280/img.png",
+   "found_on": "https://www.guardianglass.com/",
+   "kind": "img-header",
+   "fetched": "2026-12-03",
+   "shown_on_dark_chip": false
+  },
+  "hydro": {
+   "name": "Hydro",
+   "file": "assets/logos/hydro.svg",
+   "source_url": "https://www.hydro.com/hydro-com/images/hydro-logo-blue.svg",
+   "found_on": "https://www.hydro.com/en/en/",
+   "kind": "jsonld",
+   "fetched": "2026-12-03",
+   "shown_on_dark_chip": false
+  },
+  "iberinform": {
+   "name": "Iberinform",
+   "file": "assets/logos/iberinform.svg",
+   "source_url": "https://www.iberinform.es/dam/jcr:2f1ce768-d919-445e-8319-33318a0b0f3a/logo-rojo.svg",
+   "found_on": "https://www.iberinform.es/",
+   "kind": "jsonld",
+   "fetched": "2026-12-03",
+   "shown_on_dark_chip": false
+  },
+  "informa": {
+   "name": "Informa D&B",
+   "file": "assets/logos/informa.svg",
+   "source_url": "https://cdn.informa.es/sites/5c1a2fd74c7cb3612da076ea/theme/images/informa/logos/logo-informa.svg?1794468644",
+   "found_on": "https://www.informa.es/en",
+   "kind": "img-header",
+   "fetched": "2026-12-03",
+   "shown_on_dark_chip": true
+  },
+  "internorm": {
+   "name": "Internorm",
+   "file": "assets/logos/internorm.png",
+   "source_url": "https://www.internorm.com/favicon.ico",
+   "found_on": "https://www.internorm.com/en-us",
+   "kind": "icon",
+   "fetched": "2026-12-03",
+   "shown_on_dark_chip": false
+  },
+  "itesal": {
+   "name": "Itesal",
+   "file": "assets/logos/itesal.png",
+   "source_url": "https://www.itesal.es/images/logo@2x.png",
+   "found_on": "https://www.itesal.es/",
+   "kind": "img-header",
+   "fetched": "2026-12-03",
+   "shown_on_dark_chip": false
+  },
+  "jansen": {
+   "name": "Jansen",
+   "file": "assets/logos/jansen.png",
+   "source_url": "https://www.jansen.com/typo3conf/ext/next/Resources/Public/Images/Icons/apple-touch-icon.png",
+   "found_on": "https://www.jansen.com/en/",
+   "kind": "apple",
+   "fetched": "2026-12-03",
+   "shown_on_dark_chip": false
+  },
+  "kety": {
+   "name": "Grupa Kęty",
+   "file": "assets/logos/kety.svg",
+   "source_url": "https://grupakety.com/wp-content/uploads/2021/10/logogk.svg",
+   "found_on": "https://grupakety.com/",
+   "kind": "img",
+   "fetched": "2026-12-03",
+   "shown_on_dark_chip": false
+  },
+  "kline": {
+   "name": "K·LINE",
+   "file": "assets/logos/kline.png",
+   "source_url": "https://www.k-line.fr/themes/custom/kline/images/logo.png",
+   "found_on": "https://www.k-line.fr/",
+   "kind": "jsonld",
+   "fetched": "2026-12-03",
+   "shown_on_dark_chip": false
+  },
+  "lme": {
+   "name": "LME",
+   "file": "assets/logos/lme.svg",
+   "source_url": "https://commons.wikimedia.org/wiki/Special:FilePath/London_Metal_Exchange_logo.svg",
+   "found_on": "commons.wikimedia.org (via Wikidata logo property)",
+   "kind": "wikidata",
+   "fetched": "2026-12-03",
+   "shown_on_dark_chip": false
+  },
+  "madrid": {
+   "name": "Comunidad de Madrid",
+   "file": "assets/logos/madrid.svg",
+   "source_url": "https://www.comunidad.madrid/themes/custom/cm_pcen/logo.svg",
+   "found_on": "https://www.comunidad.madrid/",
+   "kind": "img-header",
+   "fetched": "2026-12-03",
+   "shown_on_dark_chip": true
+  },
+  "marco": {
+   "name": "Marco Infraestructuras",
+   "file": "assets/logos/marco.png",
+   "source_url": "https://marcoinfraestructuras.com/wp-content/uploads/2018/06/LogoMAINMA.png",
+   "found_on": "https://marcoinfraestructuras.com/",
+   "kind": "jsonld",
+   "fetched": "2026-12-03",
+   "shown_on_dark_chip": false
+  },
+  "ohla": {
+   "name": "OHLA",
+   "file": "assets/logos/ohla.svg",
+   "source_url": "https://www.ohla-group.com/wp-content/uploads/2026/09/ohla_logo.svg",
+   "found_on": "https://www.ohla-group.com/",
+   "kind": "img-header",
+   "fetched": "2026-12-03",
+   "shown_on_dark_chip": false
+  },
+  "oknoplast": {
+   "name": "Oknoplast",
+   "file": "assets/logos/oknoplast.svg",
+   "source_url": "https://oknoplast.com/wp-content/uploads/2024/01/Oknoplast-Logo.svg",
+   "found_on": "https://oknoplast.com/",
+   "kind": "img-header",
+   "fetched": "2026-12-03",
+   "shown_on_dark_chip": false
+  },
+  "permasteelisa": {
+   "name": "Permasteelisa",
+   "file": "assets/logos/permasteelisa.png",
+   "source_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Permasteelisa.jpg",
+   "found_on": "commons.wikimedia.org (via Wikidata logo property)",
+   "kind": "wikidata",
+   "fetched": "2026-12-03",
+   "shown_on_dark_chip": false
+  },
+  "qualanod": {
+   "name": "QUALANOD",
+   "file": "assets/logos/qualanod.png",
+   "source_url": "https://www.qualanod.net/assets/images/7/Qualanod_blue_94x94-d93ca587.png",
+   "found_on": "https://www.qualanod.net/",
+   "kind": "img-header",
+   "fetched": "2026-12-03",
+   "shown_on_dark_chip": false
+  },
+  "qualicoat": {
+   "name": "QUALICOAT",
+   "file": "assets/logos/qualicoat.svg",
+   "source_url": "https://www.qualicoat.net/files/assets/img/logo.svg?h=51723501b9046c966993d366b7e92132",
+   "found_on": "https://www.qualicoat.net/",
+   "kind": "img-header",
+   "fetched": "2026-12-03",
+   "shown_on_dark_chip": false
+  },
+  "reynaers": {
+   "name": "Reynaers",
+   "file": "assets/logos/reynaers.png",
+   "source_url": "https://commons.wikimedia.org/wiki/Special:FilePath/LogoReynaers.jpg",
+   "found_on": "commons.wikimedia.org (via Wikidata logo property)",
+   "kind": "wikidata",
+   "fetched": "2026-12-03",
+   "shown_on_dark_chip": false
+  },
+  "roto": {
+   "name": "Roto",
+   "file": "assets/logos/roto.svg",
+   "source_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Roto_Frank.svg",
+   "found_on": "commons.wikimedia.org (via Wikidata logo property)",
+   "kind": "wikidata",
+   "fetched": "2026-12-03",
+   "shown_on_dark_chip": false
+  },
+  "saintgobain": {
+   "name": "Saint-Gobain",
+   "file": "assets/logos/saintgobain.png",
+   "source_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Saint-Gobain%20Logo%202025.png",
+   "found_on": "commons.wikimedia.org",
+   "kind": "wikidata",
+   "fetched": "2026-12-03",
+   "shown_on_dark_chip": false
+  },
+  "savio": {
+   "name": "Savio",
+   "file": "assets/logos/savio.png",
+   "source_url": "https://savio.it/wp-content/uploads/2022/06/savio-logo.png",
+   "found_on": "https://savio.it/",
+   "kind": "img-header",
+   "fetched": "2026-12-03",
+   "shown_on_dark_chip": false
+  },
+  "schueco": {
+   "name": "Schüco",
+   "file": "assets/logos/schueco.svg",
+   "source_url": "https://www.schueco.com/resource/crblob/5206980/2898b89e88bc108c4d3c1e40276c2101/schueco-logo-75-data.svg",
+   "found_on": "https://www.schueco.com/com",
+   "kind": "img-header",
+   "fetched": "2026-12-03",
+   "shown_on_dark_chip": false
+  },
+  "siegenia": {
+   "name": "SIEGENIA",
+   "file": "assets/logos/siegenia.png",
+   "source_url": "https://www.siegenia.com/siauv4/bootstrap/assets/img/siegenia_logo.jpg",
+   "found_on": "https://www.siegenia.com/en",
+   "kind": "img-header",
+   "fetched": "2026-12-03",
+   "shown_on_dark_chip": false
+  },
+  "stacbond": {
+   "name": "Stacbond",
+   "file": "assets/logos/stacbond.png",
+   "source_url": "https://stacbond.com/wp-content/uploads/2026/07/MARCA-STACBOND-COLOR.png",
+   "found_on": "https://stacbond.com/",
+   "kind": "jsonld",
+   "fetched": "2026-12-03",
+   "shown_on_dark_chip": false
+  },
+  "strugal": {
+   "name": "Strugal",
+   "file": "assets/logos/strugal.png",
+   "source_url": "https://www.strugal.com/sites/default/files/ventanas-strugal-logo_0.png",
+   "found_on": "https://www.strugal.com/en",
+   "kind": "img-header",
+   "fetched": "2026-12-03",
+   "shown_on_dark_chip": false
+  },
+  "technal": {
+   "name": "Technal",
+   "file": "assets/logos/technal.svg",
+   "source_url": "https://www.technal.com/Static/Custom/technal/img/logo.svg",
+   "found_on": "https://www.technal.com/",
+   "kind": "img-header",
+   "fetched": "2026-12-03",
+   "shown_on_dark_chip": false
+  },
+  "tvitec": {
+   "name": "Tvitec",
+   "file": "assets/logos/tvitec.png",
+   "source_url": "https://tvitecglass.com/wp-content/uploads/2019/08/logo.png",
+   "found_on": "https://tvitecglass.com/",
+   "kind": "img-header",
+   "fetched": "2026-12-03",
+   "shown_on_dark_chip": false
+  },
+  "ucm": {
+   "name": "Universidad Complutense",
+   "file": "assets/logos/ucm.png",
+   "source_url": "https://www.ucm.es/themes/ucm24/media/img/favicon-192.png",
+   "found_on": "https://www.ucm.es/",
+   "kind": "apple",
+   "fetched": "2026-12-03",
+   "shown_on_dark_chip": false
+  },
+  "vff": {
+   "name": "VFF",
+   "file": "assets/logos/vff.svg",
+   "source_url": "https://window.de/wp-content/uploads/2022/11/logo-vff_.svg",
+   "found_on": "https://window.de/",
+   "kind": "jsonld",
+   "fetched": "2026-12-03",
+   "shown_on_dark_chip": false
+  },
+  "worldbank": {
+   "name": "World Bank",
+   "file": "assets/logos/worldbank.svg",
+   "source_url": "https://www.worldbank.org/ext/en/media_1b9d836624bdfd028dfbe9f018f3f12e52326504c.svg",
+   "found_on": "https://www.worldbank.org/ext/en/home",
+   "kind": "jsonld",
+   "fetched": "2026-12-03",
+   "shown_on_dark_chip": false
+  }
+ },
+ "images": {
+  "aluco-facade-sign": {
+   "file": "assets/img/aluco-facade-sign.webp",
+   "width": 1080,
+   "height": 770,
+   "source_url": "https://alucogodi.es/wp-content/uploads/2026/05/portadilla-noticia-dossier-25.png",
+   "credit": "Aluco Godi facade signage (cropped from the \"Dossier 2025\" cover image), aluco godi website",
+   "fetched": "2026-12-03"
+  },
+  "aluco-valdeluz-pavilion": {
+   "file": "assets/img/aluco-valdeluz-pavilion.webp",
+   "width": 1200,
+   "height": 720,
+   "source_url": "https://alucogodi.es/wp-content/uploads/2026/05/Pabellon-Valdeluz-2.jpg",
+   "credit": "Pabellón Valdeluz photo, aluco godi website",
+   "fetched": "2026-12-03"
+  },
+  "aluco-boadilla": {
+   "file": "assets/img/aluco-boadilla.webp",
+   "width": 1200,
+   "height": 941,
+   "source_url": "https://alucogodi.es/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-03-at-13.01.33.jpg",
+   "credit": "Boadilla del Monte photo, aluco godi website",
+   "fetched": "2026-12-03"
+  },
+  "aluco-mercedes": {
+   "file": "assets/img/aluco-mercedes.webp",
+   "width": 1200,
+   "height": 720,
+   "source_url": "https://alucogodi.es/wp-content/uploads/2024/04/Residencia-de-las-Mercedes-6-min-scaled.jpg",
+   "credit": "Residencia Valdeluz Las Mercedes photo, aluco godi website",
+   "fetched": "2026-12-03"
+  },
+  "aluco-alcobendas": {
+   "file": "assets/img/aluco-alcobendas.webp",
+   "width": 1200,
+   "height": 810,
+   "source_url": "https://alucogodi.es/wp-content/uploads/2025/11/Apartahotel-Alcobendas-4.jpg",
+   "credit": "Apartahotel Alcobendas photo, aluco godi website",
+   "fetched": "2026-12-03"
+  },
+  "aluco-herrera-oria": {
+   "file": "assets/img/aluco-herrera-oria.webp",
+   "width": 1200,
+   "height": 720,
+   "source_url": "https://alucogodi.es/wp-content/uploads/2025/11/herrera-Oria-1.jpg",
+   "credit": "UCAM-COE Herrera Oria photo, aluco godi website",
+   "fetched": "2026-12-03"
+  },
+  "map-valdemoro-plant": {
+   "file": "assets/img/map-valdemoro-plant.webp",
+   "width": 1000,
+   "height": 460,
+   "source_url": "https://www.openstreetmap.org/copyright",
+   "credit": "Map of Avenida de Córdoba, Valdemoro: © OpenStreetMap contributors (tiles tile.openstreetmap.org; geocode Nominatim)",
+   "fetched": "2026-12-03"
+  },
+  "itesal-it72ho-profile": {
+   "file": "assets/img/itesal-it72ho-profile.webp",
+   "width": 600,
+   "height": 468,
+   "source_url": "https://www.itesalventanas.es/imagenes/paginas/55-t72_01.jpg",
+   "credit": "Itesal IT-72HO RPT profile section image, Itesal (itesalventanas.es)",
+   "fetched": "2026-12-03"
+  },
+  "technal-soleal-evolution": {
+   "file": "assets/img/technal-soleal-evolution.webp",
+   "width": 1200,
+   "height": 675,
+   "source_url": "https://images.ctfassets.net/o4m3rk0gh1ig/gwiNZtx5fV3fXBxNtyIlC/850a8bf923c87c7ced8da189b60ab6f7/PH_TEC_Produit-Header-soleal-evolution_Fr-fr.jpg",
+   "credit": "Technal SOLEAL Evolution 55 product header image, Technal / Hydro Building Systems (technal.com)",
+   "fetched": "2026-12-03"
+  }
+ },
+ "text_chip_fallbacks": {
+  "industry": [
+   "Corialis",
+   "Metra",
+   "heroal"
+  ],
+  "company": [
+   "Alugom",
+   "Alza Obras y Servicios",
+   "Ariño Duglass",
+   "Avintia",
+   "Clásica Urbana",
+   "Domo (Indalsu)",
+   "Grupo Ortiz",
+   "Harado",
+   "Inalsa",
+   "La Veneciana",
+   "Marketiweb",
+   "PECSA",
+   "Procoin",
+   "Sando",
+   "Simer"
+  ],
+  "opps": [
+   "Adif",
+   "Alcar / Inalsa",
+   "Aluprof",
+   "Avintia",
+   "Ayuntamiento de Madrid",
+   "PLACSP",
+   "Sando"
+  ]
+ },
+ "logos_per_report": {
+  "industry": [
+   "aea",
+   "agc",
+   "akzonobel",
+   "alcoa",
+   "alucogodi",
+   "alueuropa",
+   "aluk",
+   "alumil",
+   "asefave",
+   "asoven",
+   "baux",
+   "bde",
+   "cortizo",
+   "cype",
+   "ecb",
+   "elumatec",
+   "euroWindoor",
+   "europeanaluminium",
+   "eurostat",
+   "exlabesa",
+   "extrugasa",
+   "forterro",
+   "giesse",
+   "gu",
+   "guardian",
+   "hydro",
+   "iberinform",
+   "informa",
+   "internorm",
+   "itesal",
+   "kety",
+   "kline",
+   "lme",
+   "oknoplast",
+   "permasteelisa",
+   "qualanod",
+   "qualicoat",
+   "reynaers",
+   "roto",
+   "saintgobain",
+   "savio",
+   "schueco",
+   "siegenia",
+   "strugal",
+   "technal",
+   "vff",
+   "worldbank"
+  ],
+  "company": [
+   "acr",
+   "alucogodi",
+   "alumisan",
+   "bde",
+   "cobra",
+   "comsa",
+   "copcisa",
+   "cortizo",
+   "eiffage",
+   "elcorteingles",
+   "elval",
+   "ermaksan",
+   "espirea",
+   "exlabesa",
+   "extrugasa",
+   "grulop",
+   "iberinform",
+   "informa",
+   "itesal",
+   "jansen",
+   "madrid",
+   "marco",
+   "ohla",
+   "saintgobain",
+   "schueco",
+   "stacbond",
+   "strugal",
+   "technal",
+   "tvitec"
+  ],
+  "opps": [
+   "acr",
+   "alucogodi",
+   "asefave",
+   "asoven",
+   "bde",
+   "copcisa",
+   "cortizo",
+   "cype",
+   "ecb",
+   "espirea",
+   "exlabesa",
+   "fundae",
+   "hydro",
+   "iberinform",
+   "informa",
+   "itesal",
+   "kety",
+   "lme",
+   "madrid",
+   "ohla",
+   "saintgobain",
+   "technal",
+   "tvitec",
+   "ucm"
+  ]
+ }
+}
