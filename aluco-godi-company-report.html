@@ -1,0 +1,1161 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Taller Aluco Godi SA – company report</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400..700;1,8..60,400&family=Inter:wght@400;500;600&display=swap');
+
+:root {
+  --bg: #faf8f5;
+  --surface: #f2efe9;
+  --ink: #1a1917;
+  --muted: #5c5952;
+  --rule: #d9d3c7;
+  --rule-strong: #1a1917;
+  --accent: #990f3d;
+  --font-serif: 'Source Serif 4', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0 auto;
+  max-width: 980px;
+  padding: 1.25rem 1rem 4rem;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  font-size: 0.96875rem;
+  line-height: 1.68;
+  border-top: 4px solid var(--accent);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-serif);
+  color: var(--ink);
+  font-weight: 600;
+  letter-spacing: -0.012em;
+  line-height: 1.22;
+  scroll-margin-top: 4rem;
+}
+
+h1 {
+  font-size: clamp(1.65rem, 4.5vw, 2.3rem);
+  font-weight: 700;
+  margin: 0.45rem 0 0.5rem;
+}
+
+h2 {
+  font-size: clamp(1.25rem, 3vw, 1.55rem);
+  margin: 2.75rem 0 1rem;
+  padding: 0.85rem 0 0.4rem;
+  border-top: 2px solid var(--rule-strong);
+  border-bottom: 1px solid var(--rule);
+}
+
+h3 {
+  font-size: 1.08rem;
+  margin: 1.75rem 0 0.55rem;
+}
+
+.meta {
+  color: var(--muted);
+  font-size: 0.875rem;
+  line-height: 1.5;
+  margin: 0 0 1.25rem;
+  max-width: 68ch;
+}
+
+section {
+  scroll-margin-top: 3.75rem;
+}
+
+p, section ul, section ol, blockquote {
+  max-width: 68ch;
+}
+
+p {
+  margin: 0 0 1rem;
+}
+
+section ul, section ol {
+  margin: 0 0 1.15rem;
+  padding-left: 1.25rem;
+}
+
+section li {
+  margin-bottom: 0.45rem;
+}
+
+section li > ul, section li > ol {
+  margin-top: 0.4rem;
+  margin-bottom: 0.25rem;
+}
+
+b, strong {
+  font-weight: 600;
+  color: var(--ink);
+}
+
+blockquote {
+  margin: 1.25rem 0;
+  padding: 0.25rem 0 0.25rem 1rem;
+  border-left: 2px solid var(--accent);
+  color: var(--muted);
+}
+
+hr {
+  border: 0;
+  border-top: 1px solid var(--rule);
+  margin: 2rem 0;
+}
+
+a {
+  color: var(--accent);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 2px;
+}
+
+a:hover, a:focus-visible {
+  color: var(--ink);
+}
+
+a.ref, sup.cite a {
+  font-family: var(--font-sans);
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: var(--accent);
+  text-decoration: none;
+  padding: 0 0.12rem;
+  vertical-align: super;
+  line-height: 0;
+}
+
+a.ref:hover, sup.cite a:hover {
+  text-decoration: underline;
+}
+
+sup.cite {
+  font-size: 0.75rem;
+  line-height: 0;
+}
+
+nav {
+  position: sticky;
+  top: 0;
+  z-index: 30;
+  background: var(--bg);
+  border-top: 1px solid var(--rule);
+  border-bottom: 1px solid var(--rule);
+  margin: 1.25rem -1rem 2rem;
+  padding: 0.45rem 1rem;
+}
+
+nav ol {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 0.2rem 1.05rem;
+  list-style: none;
+  margin: 0;
+  padding: 0.15rem 0;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: thin;
+  scrollbar-color: var(--rule) transparent;
+  columns: auto;
+  font-size: 0.8125rem;
+  max-width: none;
+}
+
+nav li {
+  flex: 0 0 auto;
+  margin: 0;
+}
+
+nav a {
+  display: inline-block;
+  white-space: nowrap;
+  color: var(--muted);
+  text-decoration: none;
+  padding: 0.25rem 0;
+  border-bottom: 2px solid transparent;
+}
+
+nav a:hover, nav a:focus-visible, nav a[aria-current] {
+  color: var(--accent);
+  border-bottom-color: var(--accent);
+}
+
+.tag {
+  display: inline-block;
+  font-family: var(--font-sans);
+  font-size: 0.6875rem;
+  font-weight: 500;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  line-height: 1.35;
+  padding: 0.06rem 0.38rem;
+  border-radius: 2px;
+  border: 1px solid transparent;
+  vertical-align: 0.06em;
+  white-space: nowrap;
+}
+
+.tag.c {
+  background: #edf3ee;
+  color: #24472c;
+  border-color: #c8dbc9;
+}
+
+.tag.l {
+  background: #f6f0e1;
+  color: #6c4f15;
+  border-color: #dfd0a8;
+}
+
+.tag.i {
+  background: #eceff4;
+  color: #314159;
+  border-color: #ccd4e0;
+}
+
+table.data {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  border-collapse: collapse;
+  margin: 1.25rem 0 1.75rem;
+  font-family: var(--font-sans);
+  font-size: 0.84375rem;
+  line-height: 1.48;
+  font-variant-numeric: tabular-nums;
+  border-top: 2px solid var(--rule-strong);
+  border-bottom: 1.5px solid var(--rule-strong);
+}
+
+table.data th, table.data td {
+  border: 0;
+  border-bottom: 1px solid var(--rule);
+  padding: 0.55rem 0.75rem;
+  vertical-align: top;
+  text-align: left;
+}
+
+table.data th {
+  background: var(--surface);
+  font-weight: 600;
+  font-size: 0.75rem;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  color: var(--muted);
+  border-bottom: 1px solid var(--rule-strong);
+  white-space: nowrap;
+}
+
+table.data tr:last-child td {
+  border-bottom: 0;
+}
+
+button, input, select {
+  font-family: var(--font-sans);
+  font-size: 0.875rem;
+  color: var(--ink);
+  background: #fff;
+  border: 1px solid var(--rule);
+  border-radius: 2px;
+  padding: 0.42rem 0.75rem;
+  line-height: 1.3;
+}
+
+button {
+  cursor: pointer;
+  font-weight: 500;
+}
+
+button:hover, button:focus-visible, input:focus-visible, select:focus-visible {
+  border-color: var(--accent);
+  outline: 1px solid var(--accent);
+  outline-offset: 1px;
+}
+
+button[aria-pressed="true"], button.active {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #fff;
+}
+
+figure, .chart {
+  margin: 1.5rem 0;
+  max-width: 100%;
+}
+
+figcaption {
+  font-size: 0.8125rem;
+  color: var(--muted);
+  margin-top: 0.5rem;
+}
+
+img, svg, canvas {
+  max-width: 100%;
+  height: auto;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+@media (min-width: 720px) {
+  body {
+    padding: 2rem 2rem 5rem;
+    font-size: 1rem;
+  }
+
+  nav {
+    margin: 1.5rem -2rem 2.5rem;
+    padding: 0.55rem 2rem;
+  }
+
+  table.data {
+    display: table;
+    overflow-x: visible;
+  }
+}
+
+@media print {
+  @page {
+    margin: 16mm 14mm;
+  }
+
+  body {
+    max-width: none;
+    padding: 0;
+    border-top: 0;
+    background: #fff;
+    color: #000;
+    font-size: 9.5pt;
+    line-height: 1.48;
+  }
+
+  nav {
+    position: static;
+    margin: 0.75rem 0 1.25rem;
+    padding: 0.5rem 0;
+    background: none;
+  }
+
+  nav ol {
+    display: block;
+    columns: 2;
+    column-gap: 1.5rem;
+    overflow: visible;
+    font-size: 8pt;
+  }
+
+  nav li {
+    break-inside: avoid;
+  }
+
+  nav a {
+    white-space: normal;
+    padding: 0.1rem 0;
+    color: #000;
+  }
+
+  h1, h2, h3 {
+    break-after: avoid;
+    page-break-after: avoid;
+  }
+
+  h2 {
+    margin-top: 1.5rem;
+  }
+
+  table.data {
+    display: table;
+    overflow: visible;
+    font-size: 8pt;
+  }
+
+  tr, figure, blockquote {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  a {
+    color: #000;
+    text-decoration: none;
+  }
+
+  .tag {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  button, input, select {
+    display: none;
+  }
+}
+</style></head><body>
+<h1>Taller Aluco Godi SA (A28516391), Valdemoro, Madrid</h1>
+<p class="meta">Company report compiled from public sources, 3 December 2026 (Europe/Madrid). Amounts in EUR, areas in m².</p>
+<nav><ol><li><a href="#summary">1. Summary</a></li><li><a href="#identity">2. Identity and registration</a></li><li><a href="#history">3. History and founding family</a></li><li><a href="#group">4. Ownership and group</a></li><li><a href="#officers">5. Officers and powers of attorney (every registry act found)</a></li><li><a href="#people">6. People and headcount</a></li><li><a href="#plant">7. Plant and sites</a></li><li><a href="#equipment">8. Equipment and processes</a></li><li><a href="#products">9. Product systems and certifications</a></li><li><a href="#customers">10. Customers and projects</a></li><li><a href="#suppliers">11. Suppliers</a></li><li><a href="#public">12. Public-sector work</a></li><li><a href="#workflow">13. How work is won and delivered</a></li><li><a href="#financials">14. Financials</a></li><li><a href="#payments">15. Payment behaviour and financing</a></li><li><a href="#grants">16. Grants and state aid (BDNS)</a></li><li><a href="#litigation">17. Litigation</a></li><li><a href="#ip">18. Trade marks and IP</a></li><li><a href="#digital">19. Domains, web, social and reviews</a></li><li><a href="#competitors">20. Competitors and industry context</a></li><li><a href="#conflicts">21. Conflicts between sources and corrections</a></li><li><a href="#gaps">22. Gaps and paid items</a></li><li><a href="#sources">23. Sources</a></li></ol></nav>
+<section id="summary">
+<h2>1. Summary</h2>
+<p>Taller Aluco Godi SA is a family-run aluminium and steel joinery fabricator and installer in Valdemoro, 27 km south of Madrid, operating almost exclusively as a subcontractor to building contractors across the Madrid region. All 41 project pages on its website name a building contractor as the client, spanning multi-family housing, hotels, offices and public buildings <a class="ref" href="#src-projects">[3]</a> <span class="tag c">confirmed</span>. Registered as a public limited company on 1 March 1978 <a class="ref" href="#src-ie">[16]</a> <span class="tag c">confirmed</span>, the underlying family business dates to 1973 according to its website or 1971 according to company brochures <a class="ref" href="#src-hist">[2]</a> <a class="ref" href="#src-b25">[4]</a> <span class="tag c">confirmed</span>.</p>
+<p>Annual sales ran at roughly €2.7–3.4m across 2021–2025 with 23–31 staff <a class="ref" href="#src-b25">[4]</a> <a class="ref" href="#src-cd">[23]</a> <a class="ref" href="#src-ei">[18]</a> <span class="tag l">likely</span>, on a stated run-rate of more than 10 jobs and about 450 dwellings a year <a class="ref" href="#src-b25">[4]</a> <span class="tag c">confirmed</span>. Operations are anchored by a 2,928 m² building erected in 2010 on a 3,948 m² plot at Av. de Córdoba 1-B (2,164 m² factory, 163 m² offices and a 601 m² basement car park), alongside an unbuilt 1,347 m² adjacent plot <a class="ref" href="#src-cat">[26]</a> <span class="tag c">confirmed</span>. Cortizo is the primary system house, appearing on 21 of 41 listed projects alongside Itesal, Exlabesa, Technal, Alcar (Inalsa), Strugal, Schüco and others <a class="ref" href="#src-projects">[3]</a> <span class="tag c">confirmed</span>; Aluco became a certified Technal "Aluminier" fabricator on 12 June 2025 <a class="ref" href="#src-alu">[7]</a> <span class="tag c">confirmed</span>.</p>
+<p>Governance is tightly concentrated. Juan Gómez Fabián has served as sole administrator since January 2011 and was re-elected on 17 October 2025 <a class="ref" href="#src-bo11a">[10]</a> <a class="ref" href="#src-bo25">[15]</a> <span class="tag c">confirmed</span>, while Cristina Gómez Ropero has held a power of attorney over both group companies since 18 January 2011 <a class="ref" href="#src-bo11b">[11]</a> <span class="tag c">confirmed</span>. A sister entity, Metálica de Inversiones Morges SL (B85512812, incorporated 2008), is registered for property rental and owns the trade mark "TALLERES ALUCO GODI ALUMINIO HIERRO ACERO" <a class="ref" href="#src-empm">[21]</a> <a class="ref" href="#src-tm">[24]</a> <span class="tag c">confirmed</span>; it is most likely the vehicle holding the plant land <span class="tag i">inferred</span>.</p>
+<p>Two balance-sheet and risk features stand out. Working capital is unusually stretched: in 2019 trade debtors reached 38.7% of sales and trade creditors 43.4%, against sector medians of 22.6% and 11.4% <a class="ref" href="#src-ecif">[19]</a> <a class="ref" href="#src-bde">[38]</a> <span class="tag c">confirmed</span>. Meanwhile, Aluco has drawn €37,436 in Comunidad de Madrid permanent-hire grants across 2022–2026 <a class="ref" href="#src-bdns">[25]</a> <span class="tag c">confirmed</span>, and its litigation record is small and old <a class="ref" href="#src-cendoj">[27]</a> <span class="tag c">confirmed</span>.</p>
+<p>Confidence tags used in this report:</p>
+<ul>
+<li><span class="tag c">confirmed</span> read directly in the cited source.</li>
+<li><span class="tag l">likely</span> from a reliable secondary source, or a source not re-opened today.</li>
+<li><span class="tag i">inferred</span> analyst reasoning from the cited facts.</li>
+</ul>
+</section>
+
+
+<section id="identity">
+<h2>2. Identity and registration</h2>
+<table class="data">
+<tr><th>Field</th><th>Value</th><th>Source / tag</th></tr>
+<tr><td>Legal name</td><td>Taller Aluco Godi SA. It trades as "Aluco Godi" and "Talleres Aluco Godi".</td><td><a class="ref" href="#src-site">[1]</a> <a class="ref" href="#src-ie">[16]</a> <span class="tag c">confirmed</span></td></tr>
+<tr><td>CIF</td><td>A28516391</td><td><a class="ref" href="#src-site">[1]</a> <span class="tag c">confirmed</span></td></tr>
+<tr><td>Incorporated</td><td>1 Mar 1978</td><td><a class="ref" href="#src-ei">[18]</a> <a class="ref" href="#src-ie">[16]</a> <span class="tag c">confirmed</span></td></tr>
+<tr><td>Registry</td><td>Registro Mercantil de Madrid, Tomo 4919, folio 170, sección 8, hoja M-80478. The website cites inscripción 1. The latest act is I/A 13 (17 Oct 2025).</td><td><a class="ref" href="#src-site">[1]</a> <a class="ref" href="#src-bo25">[15]</a> <span class="tag c">confirmed</span></td></tr>
+<tr><td>Share capital</td><td>€60,101.21, fully paid</td><td><a class="ref" href="#src-ei">[18]</a> <span class="tag c">confirmed</span></td></tr>
+<tr><td>Registered office</td><td>Avda. de Córdoba 1-B, P.I. La Carrehuela, Valdemoro, recorded on 23 Aug 2011. The website and brochures say Av. de Córdoba 3, and Cadastre lists 1(B).</td><td><a class="ref" href="#src-bo11c">[12]</a> <a class="ref" href="#src-cat">[26]</a> <span class="tag c">confirmed</span></td></tr>
+<tr><td>Postcode</td><td>Written variously as 28343 (Cadastre, legal notice), 28340 (contact page, old directories) and 28341 (Google)</td><td><a class="ref" href="#src-cat">[26]</a> <a class="ref" href="#src-site">[1]</a> <a class="ref" href="#src-gm">[33]</a> <span class="tag c">confirmed</span></td></tr>
+<tr><td>Activity code</td><td>CNAE 2512, manufacture of metal doors and windows (Empresia, Infoempresa). eInforma shows 2514. Grants are filed under 43.2.</td><td><a class="ref" href="#src-emp">[20]</a> <a class="ref" href="#src-ie">[16]</a> <a class="ref" href="#src-ei">[18]</a> <a class="ref" href="#src-bdns">[25]</a> <span class="tag c">confirmed</span></td></tr>
+<tr><td>Contact</td><td>91 895 27 64 / 91 809 54 02. alucoadministracion@, alucotecnico@ and info@alucogodi.es.</td><td><a class="ref" href="#src-site">[1]</a> <span class="tag c">confirmed</span></td></tr>
+<tr><td>Opening hours</td><td>Mon–Thu 08:00–13:30 and 14:30–17:00; Fri 07:00–15:00. These match the welder job advert (Mon–Thu 8–13 and 14–17, Fri 8–15).</td><td><a class="ref" href="#src-gm">[33]</a> <a class="ref" href="#src-li">[28]</a> <span class="tag c">confirmed</span></td></tr>
+<tr><td>Size band</td><td>Small company. Last accounts deposited: 2025 (eInforma); Empresia shows 2024.</td><td><a class="ref" href="#src-ei">[18]</a> <a class="ref" href="#src-emp">[20]</a> <span class="tag c">confirmed</span></td></tr>
+</table>
+</section>
+
+
+<section id="history">
+<h2>3. History and founding family</h2>
+<p>The company traces its origins to two partners, Gómez and Díaz, who conceived "Taller Godi" (joining their first surnames) "en la emigración" while living abroad, before opening their first workshop in Valdemoro's old town centre <a class="ref" href="#src-hist">[2]</a> <span class="tag c">confirmed</span>. Both company brochures date the founding to 1971 <a class="ref" href="#src-b22">[5]</a> <a class="ref" href="#src-b25">[4]</a> <span class="tag c">confirmed</span>, whereas the website gives 1973. Under the website's chronology, the Gómez family bought out Díaz in 1974 and renamed the business Taller Aluco Godi SA in 1978, with all share capital held within the family.</p>
+<p>A possible Swiss connection sits behind that emigration story. Morges, the sister company's name, is a town on Lake Geneva in Switzerland; taken alongside the "emigration" origin and the German-style spelling "Corinna", this points to the family spending time in Switzerland before 1971–73, though no source confirms it <span class="tag i">inferred</span>.</p>
+<p>Aluco expanded out of the town centre in two main relocations. First came industrial sheds bought in P.I. El Prado, dated to 2004 on the website (with adjoining sheds added later) and to 1997 in both brochures <a class="ref" href="#src-hist">[2]</a> <a class="ref" href="#src-b25">[4]</a> <span class="tag c">confirmed</span>. Directories still record the old address as "Pol. Ind. El Prado, naves 52-53, 28340" <a class="ref" href="#src-dir">[32]</a> <span class="tag c">confirmed</span>, a change of registered office was published on 13 Jan 2005 <a class="ref" href="#src-ie">[16]</a> <span class="tag c">confirmed</span>, and on 9 Jun 2004 a Valdemoro court terminated a lease on a garage Aluco had converted into storage <a class="ref" href="#src-cendoj">[27]</a> <span class="tag c">confirmed</span>. Those milestones suggest the two dates mark separate phases: buying the first El Prado shed around 1997, then consolidating operations and shifting the registered office there in 2004–05 <span class="tag i">inferred</span>. A website timeline label also refers to a move to the "polígono industrial de Valdesanchuela", which appears in no other source and is likely an older estate name or an error <span class="tag i">inferred</span>.</p>
+<p>The move to the current plant in La Carrehuela followed completion of the building in 2010 per Cadastre, with the registered office transferring on 23 Aug 2011 <a class="ref" href="#src-cat">[26]</a> <a class="ref" href="#src-bo11c">[12]</a> <span class="tag c">confirmed</span>. According to the website, NRCR Arquitectos designed the facility and Aluco's own workshops built much of it <a class="ref" href="#src-site">[1]</a> <span class="tag c">confirmed</span>.</p>
+<p>Commercial registry filings map three family tiers <a class="ref" href="#src-ie">[16]</a> <a class="ref" href="#src-bo10">[9]</a> <a class="ref" href="#src-bo11a">[10]</a> <a class="ref" href="#src-bo11b">[11]</a> <span class="tag c">confirmed</span>:</p>
+<ol>
+<li>Juan Gómez Ballesteros, joint-and-several administrator in 1998–99, then proxy.</li>
+<li>Juan Gómez Fabián and Corinna (also written Corina) Gómez Fabián, joint-and-several administrators.</li>
+<li>Cristina Gómez Ropero, proxy from 2011, and Beatriz Gómez Ropero, an architect in the technical department since 2021 <a class="ref" href="#src-lip">[31]</a> <span class="tag c">confirmed</span>.</li>
+</ol>
+<p>The shared surnames indicate parent-to-children succession, although no public record states the family relationships <span class="tag i">inferred</span>. The website states that today "only one member of the family runs the company: Don Juan Gómez Fabián" <a class="ref" href="#src-hist">[2]</a> <span class="tag c">confirmed</span>.</p>
+</section>
+
+
+<section id="group">
+<h2>4. Ownership and group</h2>
+<p>Exact shareholdings are private, as a Spanish SA does not file a public shareholder register. Family control is indicated by the website's statement that capital is "íntegro familiar" (wholly family-owned) and the absence of any corporate shareholder in eInforma's free view <a class="ref" href="#src-hist">[2]</a> <a class="ref" href="#src-ei">[18]</a> <span class="tag l">likely</span>.</p>
+<h3>Metálica de Inversiones Morges SL</h3>
+<table class="data">
+<tr><th>Field</th><th>Value</th><th>Source / tag</th></tr>
+<tr><td>CIF / registry</td><td>B85512812. Registro Mercantil de Madrid, Tomo 25985, folio 14, hoja M-468401.</td><td><a class="ref" href="#src-empm">[21]</a> <a class="ref" href="#src-bo11b">[11]</a> <span class="tag c">confirmed</span></td></tr>
+<tr><td>Incorporated</td><td>14 Aug 2008. Incorporation and sole administrator (Juan Gómez Fabián) published 25 Sep 2008.</td><td><a class="ref" href="#src-empm">[21]</a> <a class="ref" href="#src-iem">[17]</a> <span class="tag c">confirmed</span></td></tr>
+<tr><td>Address</td><td>Av. de Córdoba 3, Es: S, Pi: UE, Pt: L3 and L4, Valdemoro</td><td><a class="ref" href="#src-iem">[17]</a> <span class="tag c">confirmed</span></td></tr>
+<tr><td>Activity</td><td>CNAE 6820, letting of own property (Empresia). Infoempresa shows metal joinery, with SIC 1541 "construction of industrial buildings". The stated object is design, fabrication and installation of metal, plastic and glass work.</td><td><a class="ref" href="#src-empm">[21]</a> <a class="ref" href="#src-iem">[17]</a> <span class="tag c">confirmed</span></td></tr>
+<tr><td>Proxy</td><td>Cristina Gómez Ropero, since 18 Jan 2011</td><td><a class="ref" href="#src-bo11b">[11]</a> <span class="tag c">confirmed</span></td></tr>
+<tr><td>Size</td><td>Sales band under €0.5m; accounts deposited up to 2024</td><td><a class="ref" href="#src-empm">[21]</a> <span class="tag c">confirmed</span></td></tr>
+<tr><td>Capital</td><td>€1,219,700</td><td>eInforma, read 2–3 Dec 2026; re-fetch refused (HTTP 429) <span class="tag l">likely</span></td></tr>
+<tr><td>Grants</td><td>None in the BDNS</td><td><a class="ref" href="#src-bdns">[25]</a> <span class="tag c">confirmed</span></td></tr>
+<tr><td>Trade mark</td><td>Holder of M-3500077 "TALLERES ALUCO GODI ALUMINIO HIERRO ACERO" (see §18)</td><td><a class="ref" href="#src-tm">[24]</a> <span class="tag c">confirmed</span></td></tr>
+</table>
+<p>Public records point to Morges as the property vehicle that owns the Valdemoro land and factory and lets them to Aluco <span class="tag i">inferred</span>. Morges's registered address ("Es: S, Pi: UE, Pt: L3 y L4") mirrors Cadastre's notation for undeveloped suelo (land) units, matching the adjacent plot coded "es S, pt UE, pu LO" <a class="ref" href="#src-cat">[26]</a> <span class="tag c">confirmed</span>. That places Morges on two land lots, L3 and L4, in the La Carrehuela estate while it was still under development in 2008. Two years later the factory was finished on that frontage, Morges carries a property-letting activity code, and the trade-mark file also lists the plant address as "Av. Córdoba, 3" <a class="ref" href="#src-tm">[24]</a> <span class="tag c">confirmed</span>. Because Cadastre does not disclose legal owners, a Land Registry note is needed to confirm title (see §22).</p>
+<p>Aluco's balance sheets confirm active related-party funding <a class="ref" href="#src-ecif">[19]</a> <span class="tag c">confirmed</span>. In 2015 the company reported €226,040 in long-term investments in group companies alongside €175,991 in short-term debts to group companies. Long-term financial investments sitting outside the group line in 2018–19 climbed from €3,390 in 2015 to €231,689 in 2018 and €292,097 in 2019, pointing to ongoing cash movements between Aluco and at least one related entity, most plausibly Morges <span class="tag i">inferred</span>.</p>
+<p>A separate 2016 tax ruling points to earlier related-party cash transfers, concerning €300,000 deposited in 2008 to an individual. The appellant characterised the sum as a loan from Taller Aluco Godi SA to a partner, while the Tax Agency assessed it as income <a class="ref" href="#src-cendoj">[27]</a> <span class="tag c">confirmed</span>. The decision is anonymised and its outcome was not retrieved.</p>
+</section>
+
+
+<section id="officers">
+<h2>5. Officers and powers of attorney (every registry act found)</h2>
+<table class="data">
+<tr><th>Act date</th><th>Published</th><th>Act</th><th>Source / tag</th></tr>
+<tr><td>1 Mar 1978</td><td>–</td><td>Incorporation as Taller Aluco Godi SA</td><td><a class="ref" href="#src-ie">[16]</a> <a class="ref" href="#src-ei">[18]</a> <span class="tag c">confirmed</span></td></tr>
+<tr><td>7 Dec 1998</td><td>pre-2009 BORME</td><td>Juan Gómez Ballesteros and Juan Gómez Fabián appointed joint-and-several administrators (in office until 31 Mar 1999)</td><td><a class="ref" href="#src-ie">[16]</a> <span class="tag c">confirmed</span> (registry-derived)</td></tr>
+<tr><td>31 Mar 1999</td><td>pre-2009</td><td>Corina Gómez Fabián appointed joint-and-several administrator. Juan Gómez Ballesteros appointed proxy (apoderado); no revocation has been seen.</td><td><a class="ref" href="#src-ie">[16]</a> <span class="tag c">confirmed</span></td></tr>
+<tr><td>2001–2003, 2007–2011</td><td>BORME</td><td>Annual accounts deposits published</td><td><a class="ref" href="#src-ie">[16]</a> <span class="tag c">confirmed</span></td></tr>
+<tr><td>13 Jan 2005</td><td>BORME</td><td>Re-elections and change of registered office</td><td><a class="ref" href="#src-ie">[16]</a> <span class="tag c">confirmed</span></td></tr>
+<tr><td>7 Jan 2010 (I/A 7)</td><td>19 Jan 2010, act 18251</td><td>Re-election of Corinna and Juan Gómez Fabián as joint-and-several administrators ("Adm. Solid.")</td><td><a class="ref" href="#src-bo10">[9]</a> <span class="tag c">confirmed</span></td></tr>
+<tr><td>7 Jan 2011 (I/A 8)</td><td>20 Jan 2011, act 22130</td><td>Both cease as joint-and-several administrators. Juan Gómez Fabián becomes sole administrator. Board structure changed and bylaws fully rewritten.</td><td><a class="ref" href="#src-bo11a">[10]</a> <span class="tag c">confirmed</span></td></tr>
+<tr><td>18 Jan 2011 (I/A 9)</td><td>27 Jan 2011, act 35208</td><td>Cristina Gómez Ropero appointed proxy of Aluco</td><td><a class="ref" href="#src-bo11b">[11]</a> <span class="tag c">confirmed</span></td></tr>
+<tr><td>18 Jan 2011 (I/A 2)</td><td>27 Jan 2011, act 35215</td><td>Same proxy appointed at Metálica de Inversiones Morges SL</td><td><a class="ref" href="#src-bo11b">[11]</a> <span class="tag c">confirmed</span></td></tr>
+<tr><td>23 Aug 2011 (I/A 10)</td><td>2 Sep 2011, act 360018</td><td>Art. 2 of the bylaws amended; office moved to Avda. de Córdoba 1-B, P.I. La Carrehuela</td><td><a class="ref" href="#src-bo11c">[12]</a> <span class="tag c">confirmed</span></td></tr>
+<tr><td>17 Nov 2015 (I/A 11)</td><td>24 Nov 2015, act 475068</td><td>Juan Gómez Fabián re-elected sole administrator</td><td><a class="ref" href="#src-bo15">[13]</a> <span class="tag c">confirmed</span></td></tr>
+<tr><td>30 Oct 2020 (I/A 12)</td><td>10 Nov 2020, act 384233</td><td>Re-elected</td><td><a class="ref" href="#src-bo20">[14]</a> <span class="tag c">confirmed</span></td></tr>
+<tr><td>17 Oct 2025 (I/A 13)</td><td>24 Oct 2025, act 466991</td><td>Re-elected. Re-elections run on five-year cycles, so the next is due around Oct 2030.</td><td><a class="ref" href="#src-bo25">[15]</a> <span class="tag c">confirmed</span> / <span class="tag i">inferred</span></td></tr>
+</table>
+<p>Neither company has recorded an insolvency, capital change, merger or auditor appointment in BORME since 2009 <a class="ref" href="#src-dcif">[22]</a> <a class="ref" href="#src-bo10">[9]</a> <span class="tag c">confirmed</span>. eInforma lists Juan Gómez Fabián across all seven functional management roles and notes "Corina G." as a former financial director <a class="ref" href="#src-ei">[18]</a> <span class="tag c">confirmed</span>. (Correction to earlier notes: the 2010 appointment is joint-and-several, "solidarios", rather than joint, "mancomunados".)</p>
+</section>
+
+
+<section id="people">
+<h2>6. People and headcount</h2>
+<p>Only professional roles verified in public sources appear below.</p>
+<table class="data">
+<tr><th>Person</th><th>Role</th><th>Source / tag</th></tr>
+<tr><td>Juan Gómez Fabián</td><td>Sole administrator since 2011 and managing head</td><td><a class="ref" href="#src-bo11a">[10]</a> <a class="ref" href="#src-hist">[2]</a> <span class="tag c">confirmed</span></td></tr>
+<tr><td>Cristina Gómez Ropero</td><td>Proxy at Aluco and Morges since 2011</td><td><a class="ref" href="#src-bo11b">[11]</a> <span class="tag c">confirmed</span></td></tr>
+<tr><td>Corinna Gómez Fabián</td><td>Joint-and-several administrator 1999–2011; former financial director</td><td><a class="ref" href="#src-ie">[16]</a> <a class="ref" href="#src-ei">[18]</a> <span class="tag c">confirmed</span></td></tr>
+<tr><td>Javier Rubio Delgado</td><td>Technical director since Jan 2025; technician since Oct 2010; at Fasin Glass 2000–09.
+<p>His listed duties:</p>
+<ul>
+<li>estimates</li>
+<li>take-offs and setting-out</li>
+<li>shop sheets</li>
+<li>material orders and cost control</li>
+<li>crew planning</li>
+<li>site control</li>
+<li>invoicing</li>
+</ul></td><td><a class="ref" href="#src-lip">[31]</a> <span class="tag c">confirmed</span></td></tr>
+<tr><td>Beatriz Gómez Ropero</td><td>Architect (UPM); technical department since Feb 2021. Author of the LinkedIn post on the REBI Cuenca curtain walls (Mar 2024).</td><td><a class="ref" href="#src-lip">[31]</a> <span class="tag c">confirmed</span></td></tr>
+<tr><td>Raquel Martín Madruga</td><td>Technical architect; estimating since Dec 2022</td><td><a class="ref" href="#src-lip">[31]</a> <span class="tag c">confirmed</span></td></tr>
+<tr><td>Nuria Cifuentes (former)</td><td>Dec 2017–Dec 2019.
+<p>Her listed duties:</p>
+<ul>
+<li>estimates</li>
+<li>site measuring</li>
+<li>shop sheets</li>
+<li>invoicing</li>
+<li>after-sales</li>
+</ul>
+<p>The 2022 brochure PDF's author field reads "Nuria", which is probably her.</p></td><td><a class="ref" href="#src-lip">[31]</a> <span class="tag c">confirmed</span> / <span class="tag l">likely</span></td></tr>
+<tr><td>Eduardo Sánchez Cardiel (former)</td><td>Jul 2015–Aug 2017; now a façade engineer at Hilti</td><td><a class="ref" href="#src-lip">[31]</a> <span class="tag c">confirmed</span></td></tr>
+</table>
+<p>Public estimates of headcount range from 23 to 31, and the sources disagree by a few people:</p>
+<ul>
+<li>23 in 2025 (eInforma) <a class="ref" href="#src-ei">[18]</a> <span class="tag c">confirmed</span>.</li>
+<li>27 (Empresia) <a class="ref" href="#src-emp">[20]</a> <span class="tag c">confirmed</span>.</li>
+<li>28 (EmpresasCIF) <a class="ref" href="#src-ecif">[19]</a> <span class="tag c">confirmed</span>.</li>
+<li>24 in 2025 and 27 in 2022 (Cinco Días) <a class="ref" href="#src-cd">[23]</a> <span class="tag l">likely</span>.</li>
+<li>"stable staff of 28–31" stated by the company <a class="ref" href="#src-b25">[4]</a> <span class="tag c">confirmed</span>.</li>
+<li>11–50 band on LinkedIn, with four people linked to the page <a class="ref" href="#src-li">[28]</a> <span class="tag c">confirmed</span>.</li>
+</ul>
+<p>Contract stability improved sharply before the pandemic: permanent contracts grew from 41.7% of staff in 2017 to 46.4% in 2018 and 71.0% in 2019 <a class="ref" href="#src-ei">[18]</a> <span class="tag c">confirmed</span>. Six permanent-hire grants received across 2022–2026 indicate continued conversion and hiring of permanent fitters and workshop operatives <a class="ref" href="#src-bdns">[25]</a> <span class="tag c">confirmed</span> / <span class="tag i">inferred</span>.</p>
+<p>Recent job adverts reflect a lean technical office backing a hands-on fabrication and installation crew <a class="ref" href="#src-li">[28]</a> <span class="tag c">confirmed</span>:</p>
+<ul>
+<li>Apr 2024: technical architect or draughtsperson, fitters, and shop staff.</li>
+<li>Sep 2025: site development technician (driving licence B).</li>
+<li>Late 2025: aluminium fitters.</li>
+<li>May 2026: welder, permanent contract.</li>
+</ul>
+<p>Taken together, the filings and hiring pattern point to an organisation of 3–4 technical graduates handling estimating, drawing, purchasing, planning and invoicing, supported by roughly 20 workshop and site operatives <span class="tag i">inferred</span>.</p>
+</section>
+
+
+<section id="plant">
+<h2>7. Plant and sites</h2>
+<table class="data">
+<tr><th>Item</th><th>Value</th><th>Source / tag</th></tr>
+<tr><td>Main parcel</td><td>3869051VK4436N, Av. de Córdoba 1(B), 28343 Valdemoro. Industrial use; one building with no horizontal division; built 2010.</td><td><a class="ref" href="#src-cat">[26]</a> <span class="tag c">confirmed</span></td></tr>
+<tr><td>Plot area</td><td>3,948 m²</td><td><a class="ref" href="#src-cat">[26]</a> <span class="tag c">confirmed</span></td></tr>
+<tr><td>Built area</td><td>2,928 m² in total:
+<ul>
+<li>industrial (manufacturing), ground floor: 2,164 m²</li>
+<li>offices, first floor: 163 m²</li>
+<li>car park, basement: 601 m²</li>
+</ul></td><td><a class="ref" href="#src-cat">[26]</a> <span class="tag c">confirmed</span></td></tr>
+<tr><td>Adjacent plot</td><td>3869049VK4436N, Av. de Córdoba 1(A): undeveloped land ("suelos sin edificar"), 1,347 m², no building. Possibly the open finishing yard or a reserve plot.</td><td><a class="ref" href="#src-cat">[26]</a> <span class="tag c">confirmed</span> / <span class="tag i">inferred</span></td></tr>
+<tr><td>Company's own breakdown</td><td>
+<ul>
+<li>Workshop over 1,800 m²: aluminium shop about 720 m², iron shop about 1,100 m²</li>
+<li>Open yard for cold lacquering, galvanising and minium primer</li>
+<li>Warehouse 600 m²</li>
+<li>Offices 150–152 m²</li>
+<li>Showroom 100 m²</li>
+<li>"Dependencias particulares" (private rooms) 650 m²</li>
+</ul></td><td><a class="ref" href="#src-site">[1]</a> <a class="ref" href="#src-b25">[4]</a> <span class="tag c">confirmed</span></td></tr>
+<tr><td>Old site</td><td>P.I. El Prado, naves 52-53, Valdemoro (pre-2011)</td><td><a class="ref" href="#src-dir">[32]</a> <span class="tag c">confirmed</span></td></tr>
+<tr><td>Neighbour</td><td>Av. de Córdoba 7 (3869030VK4436N), a separate 1973 industrial building of 5,115 m². No link to Aluco is known.</td><td><a class="ref" href="#src-cat">[26]</a> <span class="tag c">confirmed</span></td></tr>
+</table>
+<p>Aluco's room-by-room breakdown sums to more than the 2,928 m² recorded by Cadastre. The 650 m² "private" area and part of the warehouse are likely double-counted inside the 2,164 m² industrial floor or sit on a mezzanine <span class="tag i">inferred</span>. Cadastre's 2010 completion year aligns with the website's account of a new facility built ahead of the 2011 registered-office move <span class="tag c">confirmed</span>.</p>
+</section>
+
+
+<section id="equipment">
+<h2>8. Equipment and processes</h2>
+<p>Aluco operates strictly as a fabricator and installer working from bought-in finished profiles and insulated glass, without a powder-coating line, glass-processing line or PVC line on view. Its value added sits in cutting, machining, assembly, steelwork and site installation <span class="tag i">inferred</span>.</p>
+<p>Listed shop-floor assets comprise an aluminium machining centre, a composite-panel cutting and milling centre, a sheet cutter (guillotine) for pieces up to 3 m, two press brakes (one identified as an Ermaksan from a photo), two double-head saws, "more than 9 automated workstations" and an own vehicle fleet <a class="ref" href="#src-site">[1]</a> <span class="tag c">confirmed</span>. In-house fabrication spans aluminium windows, doors and curtain walls; composite (ACM) cladding, sills, lintels and mullions; steel and iron railings, structures and gates; skylights and glazing installation; and stainless steel <a class="ref" href="#src-site">[1]</a> <a class="ref" href="#src-projects">[3]</a> <span class="tag c">confirmed</span>.</p>
+<p>Supply-chain boundaries are clear. Aluminium profiles arrive pre-finished from the system houses, while steel is finished on site in the open yard using cold lacquer, galvanising or minium primer <a class="ref" href="#src-site">[1]</a> <span class="tag c">confirmed</span>. Insulated glazing units are sourced from Saint-Gobain Glassolutions / La Veneciana, Tvitec and Ariño Duglass <a class="ref" href="#src-projects">[3]</a> <span class="tag c">confirmed</span>.</p>
+</section>
+
+
+<section id="products">
+<h2>9. Product systems and certifications</h2>
+<table class="data">
+<tr><th>System house</th><th>Series or materials named</th><th>Projects (site pages)</th><th>Source / tag</th></tr>
+<tr><td>Cortizo</td><td>COR-70, COR-4900, 3500 sliding, SG and ST-52 / SG-52 curtain walls, TP52, skylights</td><td>21 of 41, including Cortizo + Alugom at Cuenca</td><td><a class="ref" href="#src-projects">[3]</a> <a class="ref" href="#src-li">[28]</a> <span class="tag c">confirmed</span></td></tr>
+<tr><td>Itesal</td><td>IT72 HO; Itesal composite</td><td>6</td><td><a class="ref" href="#src-projects">[3]</a> <span class="tag c">confirmed</span></td></tr>
+<tr><td>Exlabesa</td><td>ARS 72 HO, SLIM (doors close to 3 m)</td><td>3</td><td><a class="ref" href="#src-projects">[3]</a> <a class="ref" href="#src-liv">[29]</a> <span class="tag c">confirmed</span></td></tr>
+<tr><td>Technal</td><td>FZNEXT 75 Hoja Vista (CNI job); Aluminier network from 12 Jun 2025</td><td>2–3, plus the CNI backlog</td><td><a class="ref" href="#src-projects">[3]</a> <a class="ref" href="#src-lib">[30]</a> <a class="ref" href="#src-alu">[7]</a> <span class="tag c">confirmed</span></td></tr>
+<tr><td>Alcar (Inalsa)</td><td>"alcar"</td><td>2, plus 2 backlog jobs</td><td><a class="ref" href="#src-projects">[3]</a> <a class="ref" href="#src-lib">[30]</a> <span class="tag c">confirmed</span></td></tr>
+<tr><td>Strugal</td><td>S64RP (Tryp Atocha)</td><td>1</td><td><a class="ref" href="#src-projects">[3]</a> <a class="ref" href="#src-li">[28]</a> <span class="tag c">confirmed</span></td></tr>
+<tr><td>Schüco</td><td>–</td><td>1 (Guadalajara fire station)</td><td><a class="ref" href="#src-projects">[3]</a> <span class="tag c">confirmed</span></td></tr>
+<tr><td>Domo (Indalsu) + Extrugasa</td><td>–</td><td>1 (Cruz Roja Ávila)</td><td><a class="ref" href="#src-projects">[3]</a> <span class="tag c">confirmed</span></td></tr>
+<tr><td>Simer</td><td>–</td><td>1</td><td><a class="ref" href="#src-projects">[3]</a> <span class="tag c">confirmed</span></td></tr>
+<tr><td>Jansen (steel)</td><td>iron joinery</td><td>1 (UCAM)</td><td><a class="ref" href="#src-projects">[3]</a> <span class="tag c">confirmed</span></td></tr>
+<tr><td>Composite</td><td>Elval Colour / Etalbond, Stacbond, Alumisan sheet</td><td>several</td><td><a class="ref" href="#src-projects">[3]</a> <a class="ref" href="#src-liv">[29]</a> <span class="tag c">confirmed</span></td></tr>
+</table>
+<p>The sole CE card published on Aluco's website is an outdated non-thermal-break specification <a class="ref" href="#src-ce">[6]</a> <span class="tag c">confirmed</span>. Bearing the La Carrehuela plant address, it is an EN 14351-1 label for the "Serie 300 EUR" two-leaf horizontal sliding window with 4/8/4 glazing, declaring:</p>
+<ul>
+<li>wind load class 2 / 1 (deflection C / B)</li>
+<li>watertightness 5A</li>
+<li>air permeability class 3</li>
+<li>acoustic 29 (−0; −2) dB</li>
+<li>thermal transmittance 4.3 / 4.1 W/m²K</li>
+<li>dangerous substances NPD</li>
+</ul>
+<p>The label carries "11" (meaning 2011) and was uploaded to the site in 2021. Its thermal transmittance far exceeds the 2019 CTE DB-HE limit for windows in Madrid's climate zone (about 1.8 W/m²K for new build) <a class="ref" href="#src-cte">[45]</a> <span class="tag i">inferred</span>. Declarations for the thermal-break series installed on recent projects almost certainly exist, as the fabricator is legally required to issue the DoP, but none are published online <span class="tag i">inferred</span>.</p>
+<p>Third-party credentials are sparse outside supplier schemes. Aluco became a Technal "Aluminier" certified fabricator on 12 Jun 2025, which it says enables it to offer the "Garantía Aluminier-Technal" after passing quality controls <a class="ref" href="#src-alu">[7]</a> <span class="tag c">confirmed</span>. No ISO 9001 or 14001 certificate, ASEFAVE membership or public works classification was found <a class="ref" href="#src-rolece">[48]</a> <span class="tag l">likely</span>, and the website's claim that work complies with "European standards on safety, quality and environment" names no certificate <a class="ref" href="#src-site">[1]</a> <span class="tag c">confirmed</span>.</p>
+</section>
+
+<section id="customers">
+<h2>10. Customers and projects</h2>
+<p>Aluco sells exclusively into building contractors, which appear as the named client on all 41 website project pages <a class="ref" href="#src-projects">[3]</a> <span class="tag c">confirmed</span>. No single builder exceeds 15% of listed jobs. Instead, accounts follow a short intensive cycle of 2–4 years before tapering off, moving from ACR through 2022 to Espirea from 2023 onward <span class="tag i">inferred</span>.</p>
+<table class="data">
+<tr><th>Builder</th><th>Jobs</th><th>Years</th><th>Notes</th></tr>
+<tr><td>ACR (Grupo ACR)</td><td>6</td><td>2019–2022</td><td>The brochure also shows Hotel Ibis Lavapiés (2017) <a class="ref" href="#src-b22">[5]</a>. None after 2022 <span class="tag c">confirmed</span>.</td></tr>
+<tr><td>Espirea</td><td>4</td><td>2023–2026</td><td>Current repeat client <span class="tag c">confirmed</span></td></tr>
+<tr><td>Copcisa</td><td>3, plus the Alcalá station backlog</td><td>2021–2026</td><td><a class="ref" href="#src-lib">[30]</a> <a class="ref" href="#src-liv">[29]</a> <span class="tag c">confirmed</span></td></tr>
+<tr><td>Marco Infraestructuras</td><td>2, plus a share of 85 homes with ASCH</td><td>2021–2022</td><td><span class="tag c">confirmed</span></td></tr>
+<tr><td>Alza Obras y Servicios</td><td>2</td><td>2021, 2023</td><td><span class="tag c">confirmed</span></td></tr>
+<tr><td>Clásica Urbana</td><td>2</td><td>2021, 2025</td><td><span class="tag c">confirmed</span></td></tr>
+<tr><td>Sando</td><td>2</td><td>2019, 2023</td><td><span class="tag c">confirmed</span></td></tr>
+<tr><td>Grupo Ortiz</td><td>1 on the site, 3 in the 2022 brochure</td><td>2019–2020</td><td><a class="ref" href="#src-b22">[5]</a> <span class="tag c">confirmed</span></td></tr>
+<tr><td>Grupo OHLA</td><td>1, plus the CNI backlog</td><td>2024–2026</td><td><a class="ref" href="#src-lib">[30]</a> <span class="tag c">confirmed</span></td></tr>
+<tr><td>COMSA</td><td>1 (UCAM). The 2025 brochure also credits COMSA with Castellana 200.</td><td>2024–2025</td><td><a class="ref" href="#src-b25">[4]</a> <span class="tag c">confirmed</span></td></tr>
+<tr><td>Single jobs</td><td>1 each</td><td>2016–2026</td><td>
+<ul>
+<li>El Corte Inglés</li>
+<li>Avintia</li>
+<li>Obenasa</li>
+<li>REBI</li>
+<li>ASCH</li>
+<li>Arpada</li>
+<li>Grulop</li>
+<li>Construcía</li>
+<li>Harado Construcciones</li>
+<li>Aldara</li>
+<li>Grupo Cobra</li>
+<li>Opersa</li>
+<li>Brillas Agustí</li>
+<li>Fatecsa</li>
+<li>PECSA</li>
+<li>Antilia</li>
+<li>Viales</li>
+</ul>
+<span class="tag c">confirmed</span></td></tr>
+<tr><td>From the 2022 brochure only</td><td>–</td><td>2015, 2019</td><td>Procoin (Residencial H99, Hermosilla 99) and Eiffage (Av. del Planetario) <a class="ref" href="#src-b22">[5]</a> <span class="tag c">confirmed</span></td></tr>
+<tr><td>Backlog clients (Jun 2026)</td><td>–</td><td>2026</td><td>Altagama (12 homes, Villalbilla) and Quatrorezo SL (2 luxury houses) <a class="ref" href="#src-lib">[30]</a> <span class="tag c">confirmed</span></td></tr>
+</table>
+<h3>Published package values (2022 brochure, "presupuesto de la obra")</h3>
+<table class="data">
+<tr><th>Job</th><th>Builder</th><th>Value</th><th>Year</th></tr>
+<tr><td>Residencial H99, Hermosilla 99</td><td>Procoin</td><td>€312,700</td><td>2015</td></tr>
+<tr><td>Hotel Only You Atocha</td><td>El Corte Inglés</td><td>€709,900</td><td>2016</td></tr>
+<tr><td>Hotel Ibis Lavapiés</td><td>ACR</td><td>€391,500</td><td>2017</td></tr>
+<tr><td>Prado de Pozuelo</td><td>Avintia</td><td>€585,000</td><td>2018</td></tr>
+<tr><td>Av. del Planetario housing. Labelled "Only You" in the brochure; probably the 108-home Planetario R2 scheme, 2015–19, developed by Amenábar <a class="ref" href="#src-fg">[36]</a> <span class="tag l">likely</span>.</td><td>Eiffage</td><td>€1,229,100</td><td>2019</td></tr>
+<tr><td>40 homes El Cañaveral</td><td>Grupo Ortiz</td><td>€205,100</td><td>2020</td></tr>
+<tr><td>Residencial Los Molinos, Getafe</td><td>Grupo Ortiz</td><td>€332,100</td><td>2020</td></tr>
+<tr><td>Hostal Encomienda</td><td>ACR</td><td>€134,700</td><td>2020</td></tr>
+<tr><td>Coworking Goya 36 (initial package)</td><td>ACR</td><td>€217,000</td><td>2021</td></tr>
+<tr><td>Residencial Maravillas</td><td>ACR</td><td>€796,000</td><td>2021</td></tr>
+<tr><td>Atalayas de la Dehesa</td><td>Marco</td><td>€144,000</td><td>2021</td></tr>
+<tr><td>Colegio Mayor Zurbarán</td><td>ACR</td><td>€486,400</td><td>2021</td></tr>
+</table>
+<p>Across the 12 packages disclosed in the 2022 brochure <a class="ref" href="#src-b22">[5]</a> <span class="tag c">confirmed</span>, median contract value is about €362,000 and the mean is about €462,000 <span class="tag i">inferred</span>. Against annual revenue of €2.7–3.4m and Aluco's claim of "more than 10 jobs a year", that implies 8–15 live packages in a typical year <span class="tag i">inferred</span>.</p>
+<h3>Project list (website, 41 pages)</h3>
+<table class="data">
+<tr><th>Year done</th><th>Project</th><th>Address</th><th>Builder</th><th>Architect</th><th>System and materials</th><th>Scope</th></tr>
+<tr><td>2016</td><td><a href="https://alucogodi.es/trabajos/trabajos/only-you-atocha/">Hotel Only you Atocha</a></td><td>Atocha. Madrid.</td><td>El Corte Inglés</td><td></td><td>System: Cortizo</td><td>Carpintería de aluminio, cerrajería metálica y acristalamientos</td></tr>
+<tr><td>2018</td><td><a href="https://alucogodi.es/trabajos/trabajos/prado-pozuelo/">Prado de Pozuelo</a></td><td>Camino de las Higueras, Pozuelo de Alarcón.</td><td>AVINTIA</td><td>Morph Estudio</td><td>System: Cortizo</td><td>Carpintería de aluminio.</td></tr>
+<tr><td>2019</td><td><a href="https://alucogodi.es/trabajos/trabajos/87-vallecas/">87 viviendas Vallecas</a></td><td>Avda. de la Gavia, 42. Madrid.</td><td>ORTIZ</td><td></td><td>System: Exlabesa</td><td>Carpintería de aluminio, acristalamiento, forrados.</td></tr>
+<tr><td>2019</td><td><a href="https://alucogodi.es/trabajos/trabajos/hotel-encomienda2/">Hotel Encomienda</a></td><td>Calle de la Encomienda, 16. Madrid.</td><td>ACR</td><td>Fernando Borrego Díaz</td><td>System: Cortizo</td><td>Carpintería de aluminio y acristalamiento.</td></tr>
+<tr><td>2019</td><td><a href="https://alucogodi.es/trabajos/trabajos/mar-alcala/">Museo Arqueológico Alcalá</a></td><td>Plaza de las Bernardas, s/n. Alcalá de Henares.</td><td>SANDO</td><td>Remedios Fernández-Carrión y Francisco Javier García Alcázar</td><td>System: Cortizo</td><td>Carpintería de aluminio, muros cortina, acristalamiento.</td></tr>
+<tr><td>2020</td><td><a href="https://alucogodi.es/trabajos/trabajos/goya-36/">Coworking Goya 36</a></td><td>Calle Goya, 36. Madrid.</td><td>ACR</td><td>Tasvalor Arquitectura</td><td>System: Cortizo</td><td>Carpintería de aluminio, Fachada, Acristalamiento.</td></tr>
+<tr><td>2020</td><td><a href="https://alucogodi.es/trabajos/trabajos/sede-scania/">Sede Scania</a></td><td></td><td>ACR</td><td>Artelia</td><td>System: Cortizo</td><td>Carpintería de aluminio, Fachada, Acristalamiento.</td></tr>
+<tr><td>2021</td><td><a href="https://alucogodi.es/trabajos/trabajos/11-viv-arturo-soria/">11 viviendas Arturo Soria</a></td><td>Calle Arturo Soria, 224. Madrid.</td><td>COPCISA</td><td></td><td>System: Technal</td><td>Carpintería de aluminio, cerrajería metálica y acristalamientos</td></tr>
+<tr><td>2021</td><td><a href="https://alucogodi.es/trabajos/trabajos/14-tempranales/">14 viv Tempranales</a></td><td>Avenida Arribes del Duero, 17. San Sebastián de los Reyes.</td><td>OBENASA</td><td>Junquera Arquitectos</td><td>System: Cortizo</td><td>Carpintería de aluminio</td></tr>
+<tr><td>2021</td><td><a href="https://alucogodi.es/trabajos/trabajos/28-viv-boadilla/">28 viv Boadilla</a></td><td>Calle Angel Nieto, Boadilla del monte</td><td>Marco Infraestructuras</td><td></td><td>System: Cortizo</td><td>Carpintería de aluminio, cerrajería metálica, acristalamientos, remates de fachada y forrados de aluminio.</td></tr>
+<tr><td>2021</td><td><a href="https://alucogodi.es/trabajos/trabajos/90-torrejon-ardoz/">90 viv. Torrejón de Ardoz</a></td><td>Calle de la Plata, 73. Torrejón de Ardoz.</td><td>Alza obras y servicios.</td><td>Touza Arquitectos.</td><td>System: Alcar; Composite: Elval colour</td><td>Carpintería de aluminio y acabados de fachada y forrado de composite con subestructura.</td></tr>
+<tr><td>2021</td><td><a href="https://alucogodi.es/trabajos/trabajos/atalayas-dehesa/">Atalayas de la Dehesa</a></td><td>Avda. del Santo Angel de la Guardia, 21. Madrid.</td><td>Marco infraestructuras</td><td>Aurinova Arquitectos</td><td></td><td>Cerrajería.</td></tr>
+<tr><td>2021</td><td><a href="https://alucogodi.es/trabajos/trabajos/pabellon-valdeluz-2/">Pabellón Valdeluz</a></td><td>Calle del Pintor Francisco Llorens, 2. Madrid.</td><td>Clásica Urbana</td><td>oaob arquitectura.</td><td>System: Aluminios Ayuso</td><td>Carpintería de aluminio, Muro cortina y acristalamiento.</td></tr>
+<tr><td>2021</td><td><a href="https://alucogodi.es/trabajos/trabajos/residencial-maravillas/">Residencial Maravillas</a></td><td>Calle Raimundo Fernández Villaverde, 48. Madrid.</td><td>ACR</td><td>Garrigues Asociados</td><td>System: Cortizo</td><td>Carpintería de aluminio.</td></tr>
+<tr><td>2021</td><td><a href="https://alucogodi.es/trabajos/trabajos/the-student-hotel/">The Student Hotel</a></td><td>Calle de la Ilustración, 8. Madrid.</td><td>ACR</td><td></td><td>System: Cortizo</td><td>Carpintería de aluminio, cerrajería metálica y acristalamientos.</td></tr>
+<tr><td>2022</td><td><a href="https://alucogodi.es/trabajos/trabajos/85-viv-vallecas/">85 viviendas en Vallecas</a></td><td>Calle Sierra de Aracena, 1. Madrid.</td><td>ASCH y Marco infraestructuras</td><td>N+10 arquitectos</td><td>System: Technal</td><td>Carpintería de aluminio.</td></tr>
+<tr><td>2022</td><td><a href="https://alucogodi.es/trabajos/trabajos/apartahotel-alcobendas/">Apartahotel Alcobendas</a></td><td>Av. del Monte Valdelatas, 40, 28108 Alcobendas, Madrid</td><td>ALDARA</td><td></td><td>System: Itesal</td><td>Carpintería de aluminio, Composite, Muros cortina.</td></tr>
+<tr><td>2022</td><td><a href="https://alucogodi.es/trabajos/trabajos/olegio-mayor-zurbaran/">Colegio Mayor Zurbarán</a></td><td>Calle Víctor de la Serna, 4. Madrid.</td><td>Grupo ACR</td><td>AndCompany</td><td>System: Cortizo</td><td>Carpintería de aluminio y cerrajería.</td></tr>
+<tr><td>2022</td><td><a href="https://alucogodi.es/trabajos/trabajos/residenciamercede/">Residencia Valdeluz Las Mercedes</a></td><td>Calle Cigoitia, 13. Madrid.</td><td>ARPADA</td><td>Jorge R Calvo Tapia y Roberto Tapia Melgosa</td><td>System: Cortizo</td><td>Carpintería de aluminio.</td></tr>
+<tr><td>2022</td><td><a href="https://alucogodi.es/trabajos/trabajos/viv-melquiades/">Viviendas Melquiades</a></td><td>Calle Melquiades. Madrid.</td><td>Antilia</td><td></td><td>System: Alcar</td><td>Carpintería de aluminio, remates de composite, miradores y acristalamientos</td></tr>
+<tr><td>2023 y 2024</td><td><a href="https://alucogodi.es/trabajos/trabajos/ampliaciones-ume/">Ampliaciones en la UME</a></td><td>Base Aérea de la UME, Torrejón de Ardoz.</td><td>Harado Construcciones</td><td></td><td>System: Cortizo</td><td>Carpintería de aluminio, Fachada, Acristalamiento, Muro cortina, Cerrajería.</td></tr>
+<tr><td>2023</td><td><a href="https://alucogodi.es/trabajos/trabajos/biobanco/">Biobanco del Instituto Carlos III</a></td><td>Instituto Carlos III, Majadahonda.</td><td>SANDO</td><td>Enrique Fombella Guillem</td><td>System: Cortizo</td><td>Carpintería de aluminio y Cerrajería metálica</td></tr>
+<tr><td>2023</td><td><a href="https://alucogodi.es/trabajos/trabajos/centro-cultural-vicalvaro/">Centro Cultural Vicalvaro</a></td><td>Calle del Titanio 5, Vicálvaro.</td><td>PECSA</td><td></td><td>System: Itesal</td><td>Carpintería de aluminio, acristalamientos, composite y remates de fachada.</td></tr>
+<tr><td>2023</td><td><a href="https://alucogodi.es/trabajos/trabajos/miradorcanaveral/">Mirador del Cañaveral</a></td><td>Calle Arroyo del Cañaveral, 135. Madrid.</td><td>ALZA</td><td>Junquera Arquitectos</td><td>System: Cortizo</td><td>Carpintería de aluminio</td></tr>
+<tr><td>2023</td><td><a href="https://alucogodi.es/trabajos/trabajos/rescasablanca/">Residencia Casablanca – Vallecas</a></td><td>Avda. Democracia, 9. Madrid.</td><td>ESPIREA</td><td></td><td>System: Itesal; Composite: Itesal</td><td>Carpintería de aluminio, cerrajería, acabados de fachada, divisiones interiores.</td></tr>
+<tr><td>2024</td><td><a href="https://alucogodi.es/trabajos/trabajos/31-aptos-lerida/">31 aptos Calle Lérida</a></td><td>Calle Lérida, 41. Madrid.</td><td>ESPIREA</td><td>Arktist</td><td>System: Itesal; Glass: Glassolution; Composite: Etalbond</td><td>Carpintería de aluminio, forrados de composite, acristalamiento</td></tr>
+<tr><td>2024</td><td><a href="https://alucogodi.es/trabajos/trabajos/34-13-orquideas/">34+13 viviendas C.Orquídeas</a></td><td>Calle de las Orquídeas, 1. Madrid.</td><td>ESPIREA</td><td>Virai Arquitectura</td><td>System: Cortizo; Composite: Etalbond – elval colour</td><td>Carpintería de aluminio y acabados de composite. Miradores.</td></tr>
+<tr><td>2024</td><td><a href="https://alucogodi.es/trabajos/trabajos/90-viv-canaveral/">90 viv. Cañaveral</a></td><td>Avenida Miguel Delibes, 52. Madrid.</td><td>FATECSA</td><td></td><td>System: Cortizo</td><td>Carpintería de aluminio, cerrajería, metálica y acabados de fachada.</td></tr>
+<tr><td>2024</td><td><a href="https://alucogodi.es/trabajos/trabajos/castellana-200/">CASTELLANA 200</a></td><td>Paseo de la Castellana, 200. Madrid.</td><td>CONSTRUCÍA</td><td></td><td>System: Cortizo</td><td>Carpintería de aluminio, cerrajería metálica y acristalamientos</td></tr>
+<tr><td>2024</td><td><a href="https://alucogodi.es/trabajos/trabajos/hotel-tryp-atocha/">Hotel Tryp Atocha</a></td><td></td><td>Grupo Ohla</td><td></td><td>System: Strugal; Glass: Glasssolution-Saint Gobain</td><td>Carpintería de aluminio y acristalamientos.</td></tr>
+<tr><td>2024</td><td><a href="https://alucogodi.es/trabajos/trabajos/juzgados-leganes/">Juzgados Leganés</a></td><td>Plaza de la Comunidad de Madrid, 5. Leganés.</td><td>GRULOP</td><td></td><td>System: Cortizo</td><td>Carpintería de aluminio, acristalar, forrados de fachada y lucernario con lamas de protección solar.</td></tr>
+<tr><td>2024</td><td><a href="https://alucogodi.es/trabajos/trabajos/nave-cuenca/">Nave Cuenca</a></td><td>Travesía de la Cruz Roja Española, 6. Cuenca.</td><td>REBI, SL</td><td></td><td>System: Cortizo y Alugom</td><td>Carpintería de aluminio, muros cortina, divisiones interiores y acristalamientos.</td></tr>
+<tr><td>2024</td><td><a href="https://alucogodi.es/trabajos/trabajos/sede-cruz-roja-avila/">Sede de la Cruz Roja en Ávila</a></td><td>Calle de los Hornos Caleros, Ávila.</td><td>Copcisa</td><td></td><td>System: Domo de Indalsu y Extrugasa; Glass: Tvitec</td><td>Carpintería de aluminio, Fachada, Acristalamiento, Muro Cortina.</td></tr>
+<tr><td>2025</td><td><a href="https://alucogodi.es/trabajos/trabajos/19-viv-comandante-fontanes/">19 viv Comandante Fontaner</a></td><td>Calle Comandante Fontanes, Madrid.</td><td>Brillas Agustí</td><td></td><td>System: Simer</td><td>Carpintería de aluminio, acristalamientos y remates de fachada.</td></tr>
+<tr><td>2025</td><td><a href="https://alucogodi.es/trabajos/trabajos/20-viv-valdemoro/">20 viv. Valdemoro</a></td><td>Valdemoro. Madrid.</td><td>OPERSA</td><td></td><td>System: Itesal</td><td>Carpintería de aluminio y acristalamientos</td></tr>
+<tr><td>2025</td><td><a href="https://alucogodi.es/trabajos/trabajos/liceo-frances/">Liceo Francés</a></td><td>Plaza del Liceo, Madrid.</td><td>Clásica urbana</td><td>Alberto Campo Baeza</td><td>System: Cortizo; Glass: Ariño Duglass</td><td>Carpintería de aluminio, Fachada, Acristalamiento, cerrajería.</td></tr>
+<tr><td>2025</td><td><a href="https://alucogodi.es/trabajos/trabajos/parque-bomberos-gualajara/">Parque Bomberos Gualajara</a></td><td>-Avenida de Francia, Guadalajara. Castilla la Mancha.</td><td>Grupo cobra</td><td></td><td>System: Schucco</td><td>Carpintería de aluminio y acristalamientos</td></tr>
+<tr><td>2025</td><td><a href="https://alucogodi.es/trabajos/trabajos/ucam-herrera-oria/">UCAM-COE Herrera Oria</a></td><td>Calle Herrera Oria, 3. Madrid.</td><td>COMSA</td><td></td><td>System: Itesal; Glass: Glassolution; Composite: Stacbond; Skylight: Cortizo; Steel: Jansen</td><td>Carpintería de aluminio, cerrajería metálica, acristalamientos, lucernarios, acabados en fachada.</td></tr>
+<tr><td>2026</td><td><a href="https://alucogodi.es/trabajos/trabajos/12-viv-hernandez-de-tejada/">12 viv. Hernandez de Tejada</a></td><td>Calle Hernández de Tejada, Madrid.</td><td>ESPIREA</td><td></td><td>Composite: Stac</td><td>Carpintería de aluminio, acabados de fachada.</td></tr>
+<tr><td>2026</td><td><a href="https://alucogodi.es/trabajos/trabajos/14-viviendas-en-boadilla-del-monte/">14 viviendas en Boadilla del Monte</a></td><td>Calle Álvaro de Bazán, Boadilla del Monte</td><td>VIALES</td><td></td><td>System: Exlabesa</td><td>Carpintería de aluminio y acristalamientos</td></tr>
+<tr><td>2026</td><td><a href="https://alucogodi.es/trabajos/trabajos/39-viv-vallecas/">39 viv Vallecas</a></td><td>Calle Almonte, Vallecas, Madrid.</td><td>COPCISA</td><td></td><td>System: Exlabesa; Glass: Glassolution-saint Gobain; Composite: Elval Colour; Sheet: Alumisan</td><td>Carpintería de aluminio, cerrajería metálica, composite y acristalamientos</td></tr>
+</table>
+<p>Fields are transcribed directly from each website project page <a class="ref" href="#src-projects">[3]</a> <span class="tag c">confirmed</span>, preserving published spellings such as "Schucco" and "Gualajara".</p>
+<h3>Other jobs named in other sources</h3>
+<p>Four active backlog awards were announced on 17 Jun 2026 <a class="ref" href="#src-lib">[30]</a> <span class="tag c">confirmed</span>:</p>
+<ul>
+<li>Alcalá de Henares railway station for Copcisa (Cortizo COR 70 and TP52)</li>
+<li>CNI headquarters refurbishment for OHLA (Technal FZNEXT 75 Hoja Vista)</li>
+<li>12 homes in Villalbilla for Altagama (Inalsa alcar)</li>
+<li>2 luxury houses for Quatrorezo SL (Inalsa alcar)</li>
+</ul>
+<p>Older references listed by the technical director span residential, institutional and retail work: CNIC, Fundación Síndrome de Down in Tres Olivos, 65 homes in Ciudad Real, 38 homes in Leganés, 19 houses in Boadilla, Residencia Carlos III in Getafe, Alpedrete health centre, Burger King Leganés, Citroën Mejorada, CM Vasco de Quiroga, Carrefour Alboraia and Loranca <a class="ref" href="#src-lip">[31]</a> <span class="tag c">confirmed</span>. Earlier still, a 1999 court ruling records a Segovia project with developer Viviendas del Eresma in which Segovia council sued both parties <a class="ref" href="#src-cendoj">[27]</a> <span class="tag c">confirmed</span>.</p>
+<p>Architects credited across website project pages and the 2025 brochure are Morph Estudio, Fernando Borrego Díaz, Tasvalor, Artelia, Junquera Arquitectos (twice), Aurinova, oaob, Garrigues Asociados, N+10, AndCompany, Enrique Fombella, Virai, Arktist, Alberto Campo Baeza, Touza, Remedios Fernández-Carrión with F. J. García Alcázar, Jorge R. Calvo Tapia with Roberto Tapia Melgosa, and (in the 2025 brochure) Broadway Malyan, Grupotec and Pagán Hernández <a class="ref" href="#src-projects">[3]</a> <a class="ref" href="#src-b25">[4]</a> <span class="tag c">confirmed</span>.</p>
+</section>
+
+
+<section id="suppliers">
+<h2>11. Suppliers</h2>
+<table class="data">
+<tr><th>Category</th><th>Supplier</th><th>Source / tag</th></tr>
+<tr><td>Aluminium systems</td><td>Cortizo, Itesal, Exlabesa, Technal, Alcar/Inalsa, Strugal, Schüco, Domo (Indalsu), Extrugasa, Simer, Alugom. Profile for Pabellón Valdeluz came via the distributor Aluminios Ayuso.</td><td><a class="ref" href="#src-projects">[3]</a> <span class="tag c">confirmed</span></td></tr>
+<tr><td>Steel systems</td><td>Jansen</td><td><a class="ref" href="#src-projects">[3]</a> <span class="tag c">confirmed</span></td></tr>
+<tr><td>Glass</td><td>Saint-Gobain Glassolutions / La Veneciana; Tvitec; Ariño Duglass (Liceo Francés)</td><td><a class="ref" href="#src-projects">[3]</a> <a class="ref" href="#src-liv">[29]</a> <span class="tag c">confirmed</span></td></tr>
+<tr><td>Composite and sheet</td><td>Elval Colour (Etalbond), Stacbond, Alumisan, Itesal composite</td><td><a class="ref" href="#src-projects">[3]</a> <span class="tag c">confirmed</span></td></tr>
+<tr><td>Machinery</td><td>Ermaksan (press brake)</td><td><a class="ref" href="#src-site">[1]</a> <span class="tag c">confirmed</span> (photo)</td></tr>
+<tr><td>Web agency</td><td>Marketiweb. Its domain is authorised in the alucogodi.es SPF record, which suggests it sends mail or manages the site.</td><td><a class="ref" href="#src-dns">[35]</a> <span class="tag c">confirmed</span> / <span class="tag i">inferred</span></td></tr>
+</table>
+<p>Supplier credit carries a heavy share of working capital: trade creditors reached 43% of sales in 2019, pointing to payment terms of 90–120 days or more <a class="ref" href="#src-ecif">[19]</a> <span class="tag i">inferred</span>. Even so, court records show no litigation with suppliers <a class="ref" href="#src-cendoj">[27]</a> <span class="tag c">confirmed</span>.</p>
+</section>
+
+
+<section id="public">
+<h2>12. Public-sector work</h2>
+<p>Aluco enters public-sector buildings as a subcontractor to main contractors rather than as a direct bidder. Web searches turned up no contract awarded directly to the company, and it holds no active classification in ROLECE <a class="ref" href="#src-rolece">[48]</a> <span class="tag l">likely</span>, although the Plataforma de Contratación search was not exhaustive (see §22). Under the LCSP, formal classification is compulsory only on works contracts of €500,000 or more; below that threshold, bidders may prove solvency by other means <a class="ref" href="#src-lcsp">[41]</a> <span class="tag c">confirmed</span>.</p>
+<p>Documented public-sector subcontracts cover defence, justice, health, culture, transport and security assets <a class="ref" href="#src-projects">[3]</a> <a class="ref" href="#src-lib">[30]</a> <span class="tag c">confirmed</span>:</p>
+<ul>
+<li>Military Emergencies Unit (UME) base, Torrejón (via Harado, 2023–24)</li>
+<li>Leganés courts, Comunidad de Madrid (via Grulop, 2024)</li>
+<li>ISCIII Biobank (via Sando, 2023)</li>
+<li>Regional Archaeological Museum, Alcalá (via Sando, 2019)</li>
+<li>Vicálvaro cultural centre, Madrid City (via PECSA, 2023)</li>
+<li>Guadalajara fire station (via Grupo Cobra, 2025)</li>
+<li>CNI headquarters (via OHLA, 2026)</li>
+<li>Alcalá railway station (via Copcisa, 2026)</li>
+</ul>
+</section>
+
+<section id="workflow">
+<h2>13. How work is won and delivered</h2>
+<p>Most of Aluco's revenue comes from private subcontracts awarded by main contractors. Public projects run through the same operational sequence, with the LCSP governing the prime contract and, via art. 216, subcontractor payment obligations. The ten stages below set Spanish legal and trade norms alongside Aluco's publicly documented practice from lead generation to final collection.</p>
+<svg viewBox="0 0 1000 330" width="100%" role="img" aria-label="Flow of a joinery package from lead to payment" style="max-width:1000px;font-family:Arial,sans-serif;font-size:12px">
+<defs><marker id="ar" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#555"/></marker></defs>
+<g fill="#f2f5f8" stroke="#557" stroke-width="1">
+<rect x="10" y="20" width="170" height="70" rx="6"/><rect x="210" y="20" width="170" height="70" rx="6"/><rect x="410" y="20" width="170" height="70" rx="6"/><rect x="610" y="20" width="170" height="70" rx="6"/><rect x="810" y="20" width="170" height="70" rx="6"/>
+<rect x="810" y="200" width="170" height="70" rx="6"/><rect x="610" y="200" width="170" height="70" rx="6"/><rect x="410" y="200" width="170" height="70" rx="6"/><rect x="210" y="200" width="170" height="70" rx="6"/><rect x="10" y="200" width="170" height="70" rx="6"/>
+</g>
+<g fill="#111" text-anchor="middle">
+<text x="95" y="45" font-weight="bold">1 Lead</text><text x="95" y="63">builder invitation, architect spec,</text><text x="95" y="78">tender via builder, introducer</text>
+<text x="295" y="45" font-weight="bold">2 Take-off and quote</text><text x="295" y="63">bill of quantities, unit prices</text><text x="295" y="78">1–3 weeks; short validity</text>
+<text x="495" y="45" font-weight="bold">3 Negotiation and contract</text><text x="495" y="63">unit price or lump sum, 5% retention,</text><text x="495" y="78">penalties, payment days</text>
+<text x="695" y="45" font-weight="bold">4 Shop drawings</text><text x="695" y="63">site survey, setting-out, samples,</text><text x="695" y="78">builder/architect approval</text>
+<text x="895" y="45" font-weight="bold">5 Material orders</text><text x="895" y="63">profiles 2–3 wks (lacquered),</text><text x="895" y="78">glass and composite in parallel</text>
+<text x="895" y="225" font-weight="bold">6 Fabrication</text><text x="895" y="243">cut, machine, assemble,</text><text x="895" y="258">steel finishing in yard</text>
+<text x="695" y="225" font-weight="bold">7 Site installation</text><text x="695" y="243">sub-frames, frames, glazing, trims;</text><text x="695" y="258">REA, subcontracting book</text>
+<text x="495" y="225" font-weight="bold">8 Monthly certificate</text><text x="495" y="243">measured with builder,</text><text x="495" y="258">invoice less 5% retention</text>
+<text x="295" y="225" font-weight="bold">9 Snags and handover</text><text x="295" y="243">punch list, as-builts, CE/DoP,</text><text x="295" y="258">LOE 1/3/10-year liability</text>
+<text x="95" y="225" font-weight="bold">10 Payment and collection</text><text x="95" y="243">60 days legal max; 87 days actual</text><text x="95" y="258">retention back after ~1 year</text>
+</g>
+<g stroke="#555" stroke-width="1.5" marker-end="url(#ar)">
+<line x1="180" y1="55" x2="208" y2="55"/><line x1="380" y1="55" x2="408" y2="55"/><line x1="580" y1="55" x2="608" y2="55"/><line x1="780" y1="55" x2="808" y2="55"/>
+<line x1="895" y1="90" x2="895" y2="198"/>
+<line x1="810" y1="235" x2="782" y2="235"/><line x1="610" y1="235" x2="582" y2="235"/><line x1="410" y1="235" x2="382" y2="235"/><line x1="210" y1="235" x2="182" y2="235"/>
+</g>
+<text x="500" y="140" text-anchor="middle" fill="#444">Typical elapsed time for a housing package: about 6–14 months from award to final certificate; retention released about 12 months after handover (inferred from the norms below)</text>
+<text x="500" y="310" text-anchor="middle" fill="#444">Stages 7 and 8 repeat monthly while the job runs. Figures are norms with sources in the tables; Aluco's own practice is tagged separately.</text>
+</svg>
+
+<h3>Stage 1. Lead sources</h3>
+<table class="data">
+<tr><th>Aspect</th><th>Industry and Spanish norm</th><th>Aluco practice</th></tr>
+<tr><td>Private housing and commercial</td><td>Main contractors send invitations to bid (petición de oferta) to 3–6 joinery subcontractors per package. The architect's specification of a system house and series often narrows the field to that system's fabricators <span class="tag i">inferred</span>.</td><td>All website jobs come through builders <a class="ref" href="#src-projects">[3]</a> <span class="tag c">confirmed</span>. Repeat builders are ACR (6), Espirea (4) and Copcisa (3 + backlog) <span class="tag c">confirmed</span>. Architect Junquera appears on two jobs with different builders <span class="tag c">confirmed</span>.</td></tr>
+<tr><td>Public tenders</td><td>Contracts are advertised on the Plataforma de Contratación del Sector Público and on regional portals. Lots let small firms bid directly. Classification is required only from €500,000 (works) <a class="ref" href="#src-lcsp">[41]</a> <span class="tag c">confirmed</span>. Façade packages usually go to the main contractor, who subcontracts the joinery under LCSP arts. 215–217 <a class="ref" href="#src-lcsp">[41]</a> <span class="tag c">confirmed</span>.</td><td>Aluco is reached through builders (see §12). No direct awards or classification were found <a class="ref" href="#src-rolece">[48]</a> <span class="tag l">likely</span>.</td></tr>
+<tr><td>System-house referral</td><td>System houses refer jobs to their approved fabricator networks (for example Technal Aluminier and similar programmes) <a class="ref" href="#src-alu">[7]</a> <span class="tag l">likely</span>.</td><td>Technal Aluminier since 12 Jun 2025 <a class="ref" href="#src-alu">[7]</a> <span class="tag c">confirmed</span>.</td></tr>
+<tr><td>Introducers</td><td>Commission agents who introduce a builder are used in the trade. Their fees are an informal cost of winning work <span class="tag i">inferred</span>.</td><td>A court ordered Aluco to pay €8,810.22: a 2.5% commission claimed for introducing the builder for works for Oproler worth more than €300,000. Aluco lost the 2020 appeal <a class="ref" href="#src-cendoj">[27]</a> <span class="tag c">confirmed</span>.</td></tr>
+<tr><td>Marketing</td><td>Reference lists, brochures, LinkedIn, and site visits by builders <span class="tag i">inferred</span>.</td><td>The firm publishes:
+<ul>
+<li>41 project pages</li>
+<li>bilingual brochures (2022, 2025)</li>
+<li>an active LinkedIn page since Apr 2024</li>
+<li>a quote request form on the website</li>
+</ul>
+The mayor of Valdemoro visited on 14 Oct 2026 <a class="ref" href="#src-projects">[3]</a> <a class="ref" href="#src-b25">[4]</a> <a class="ref" href="#src-mayor">[8]</a> <span class="tag c">confirmed</span>.</td></tr>
+</table>
+
+<h3>Stage 2. Take-off, estimating and quotes</h3>
+<table class="data">
+<tr><th>Aspect</th><th>Norm</th><th>Aluco practice</th></tr>
+<tr><td>Basis</td><td>The project's bill of quantities (mediciones y presupuesto), priced per item (partida): unit price per window type or per m² of curtain wall. The quote states the system, finish, glass make-up and exclusions <span class="tag i">inferred</span>.</td><td>The technical director's duties include "estimates, take-offs" (mediciones). A technical architect has worked on estimating since Dec 2022 <a class="ref" href="#src-lip">[31]</a> <span class="tag c">confirmed</span>.</td></tr>
+<tr><td>Time to quote</td><td>About 1–3 weeks for a housing package <span class="tag i">inferred</span>. No published standard exists.</td><td>Not published.</td></tr>
+<tr><td>Price validity</td><td>Short, often 15–30 days, because aluminium and glass prices move. RDL 3/2022 recognised aluminium among the materials whose 2021–22 price surge justified exceptional revision in public contracts <a class="ref" href="#src-rdl3">[42]</a> <span class="tag c">confirmed</span> / <span class="tag i">inferred</span>.</td><td>Not published.</td></tr>
+<tr><td>Cost structure</td><td>Sector C251 (€2–10m firms) in 2024: personnel 27% of sales; value added 38% <a class="ref" href="#src-bde">[38]</a> <span class="tag c">confirmed</span>.</td><td>2019: materials 54.9%, personnel 31.6% of sales <a class="ref" href="#src-ecif">[19]</a> <span class="tag c">confirmed</span>.</td></tr>
+</table>
+
+<h3>Stage 3. Negotiation and contract terms</h3>
+<table class="data">
+<tr><th>Term</th><th>Norm</th><th>Aluco practice</th></tr>
+<tr><td>Price form</td><td>Private subcontracts are usually unit prices applied to measured work (precios unitarios), sometimes a lump sum (precio cerrado). Public main contracts can include price revision once 20% of the work is done and 2 years have passed (LCSP art. 103) <a class="ref" href="#src-lcsp">[41]</a> <span class="tag c">confirmed</span>. RDL 3/2022 allowed exceptional revision when material costs rose more than 5%, capped at 20% of the contract price <a class="ref" href="#src-rdl3">[42]</a> <span class="tag c">confirmed</span>. Subcontractors only benefit if their subcontract passes it on <span class="tag i">inferred</span>.</td><td>The brochure values are stated as one "presupuesto de la obra" per job <a class="ref" href="#src-b22">[5]</a> <span class="tag c">confirmed</span>. The contract form is not published.</td></tr>
+<tr><td>Retention</td><td>5% of each certificate is held as a guarantee and released at the end of the guarantee period, usually one year after handover <a class="ref" href="#src-ret">[46]</a> <span class="tag l">likely</span>.</td><td>Not published. Retentions are probably part of Aluco's high debtor balance <span class="tag i">inferred</span>.</td></tr>
+<tr><td>Guarantees</td><td>Bank or insurance bonds are sometimes asked of subcontractors instead of retention <span class="tag i">inferred</span>. In public main contracts the definitive guarantee is 5% of the award price (LCSP art. 107) <a class="ref" href="#src-lcsp">[41]</a> <span class="tag c">confirmed</span>.</td><td>ICO-COVID guaranteed financing in 2020 (§15) shows bank relationships, but no bonding line is public <a class="ref" href="#src-bdns">[25]</a> <span class="tag c">confirmed</span>.</td></tr>
+<tr><td>Penalties</td><td>Daily delay penalties are passed down from the main contract. In public contracts the default is €0.60 per €1,000 of price per day (LCSP art. 193) <a class="ref" href="#src-lcsp">[41]</a> <span class="tag c">confirmed</span>.</td><td>No penalty dispute was found in court records <a class="ref" href="#src-cendoj">[27]</a> <span class="tag c">confirmed</span>.</td></tr>
+<tr><td>Payment days</td><td>30 days by default, extendable by agreement to no more than 60 (Ley 3/2004, art. 4) <a class="ref" href="#src-l3">[40]</a> <span class="tag c">confirmed</span>. Under public works the main contractor must pay subcontractors within the Ley 3/2004 limits, and the public body can check this (LCSP arts. 216–217) <a class="ref" href="#src-lcsp">[41]</a> <span class="tag c">confirmed</span>.</td><td>See Stage 10.</td></tr>
+<tr><td>Decision-makers</td><td>On the builder side: the purchasing department (compras) and the site manager (jefe de obra). The architect or project management approves equivalent systems <span class="tag i">inferred</span>.</td><td>The technical director handles cost control and orders; the sole administrator signs <a class="ref" href="#src-lip">[31]</a> <a class="ref" href="#src-ei">[18]</a> <span class="tag l">likely</span>.</td></tr>
+</table>
+
+<h3>Stage 4. Shop drawings, setting-out and approvals</h3>
+<table class="data">
+<tr><th>Aspect</th><th>Norm</th><th>Aluco practice</th></tr>
+<tr><td>Documents</td><td>
+<ul>
+<li>Site survey of the openings (toma de medidas)</li>
+<li>Shop drawings and cutting sheets (planos y hojas de taller)</li>
+<li>Product samples and system technical sheets</li>
+<li>DoP and CE label per EN 14351-1, issued by the fabricator, who is legally the window's manufacturer</li>
+</ul>
+Approval comes from the builder and the site management team (dirección facultativa) <a class="ref" href="#src-ce">[6]</a> <span class="tag i">inferred</span>.</td><td>The technical director's duties include "take-offs and setting-out" and "shop sheets". The former technician's included site measuring and shop sheets <a class="ref" href="#src-lip">[31]</a> <span class="tag c">confirmed</span>. The architect in the technical department since 2021 suggests drawings are done in-house <a class="ref" href="#src-lip">[31]</a> <span class="tag i">inferred</span>.</td></tr>
+<tr><td>Energy rules</td><td>CTE DB-HE 2019 limits window U-values. Madrid's zone D3 requires thermal-break systems for new build <a class="ref" href="#src-cte">[45]</a> <span class="tag c">confirmed</span> / <span class="tag l">likely</span>.</td><td>Recent series (COR-70, IT72 HO, ARS 72 HO, FZNEXT 75) are thermal-break <a class="ref" href="#src-projects">[3]</a> <span class="tag c">confirmed</span>.</td></tr>
+</table>
+
+<h3>Stage 5. Material ordering and lead times</h3>
+<table class="data">
+<tr><th>Aspect</th><th>Norm</th><th>Aluco practice</th></tr>
+<tr><td>Profiles</td><td>Lacquered profiles usually take 2–3 weeks, and common colours from stock as little as about 10 days. Special finishes take longer, up to about 6 weeks. Cortizo has a stock warehouse in Manzanares <a class="ref" href="#src-lead">[47]</a> <span class="tag l">likely</span>.</td><td>Cortizo is the main system house (21 of 41 jobs) <a class="ref" href="#src-projects">[3]</a> <span class="tag c">confirmed</span>. The technical director handles material orders and cost control <a class="ref" href="#src-lip">[31]</a> <span class="tag c">confirmed</span>.</td></tr>
+<tr><td>Glass and composite</td><td>Insulated glass units usually take 2–4 weeks; laminated or oversize units take longer <span class="tag i">inferred</span>.</td><td>Glassolutions / La Veneciana, Tvitec, Ariño Duglass (units over 6 m at Liceo Francés) <a class="ref" href="#src-projects">[3]</a> <span class="tag c">confirmed</span>.</td></tr>
+</table>
+
+<h3>Stage 6. Fabrication</h3>
+<table class="data">
+<tr><th>Aspect</th><th>Norm</th><th>Aluco practice</th></tr>
+<tr><td>Process</td><td>Cut, machine (drainage, hardware), crimp or assemble corners, fit gaskets and hardware, then glaze in the shop or on site. Factory production control is required to support CE marking <span class="tag i">inferred</span>.</td><td>About 720 m² aluminium shop and 1,100 m² iron shop, more than 9 automated workstations, own finishing yard for steel <a class="ref" href="#src-site">[1]</a> <span class="tag c">confirmed</span>. Aluminier accreditation required passing quality controls <a class="ref" href="#src-alu">[7]</a> <span class="tag c">confirmed</span>.</td></tr>
+<tr><td>Typical custom window lead time</td><td>Fabricators quote about 3–5 weeks, or 10–20 working days depending on load <a class="ref" href="#src-lead">[47]</a> <span class="tag l">likely</span>.</td><td>Not published.</td></tr>
+</table>
+
+<h3>Stage 7. Site installation and coordination</h3>
+<table class="data">
+<tr><th>Aspect</th><th>Norm</th><th>Aluco practice</th></tr>
+<tr><td>Sequence</td><td>
+<ol>
+<li>Sub-frames (precercos) are fixed during masonry.</li>
+<li>Frames and leaves follow once the façade and plaster are done.</li>
+<li>Then come glazing, sealing, trims and cladding.</li>
+</ol>
+This is usually coordinated in weekly site meetings with the jefe de obra <span class="tag i">inferred</span>.</td><td>The 90 homes at Cañaveral covered everything "from fabrication and installation of the sub-frames" <a class="ref" href="#src-projects">[3]</a> <span class="tag c">confirmed</span>. Castellana 200 replaced windows in occupied homes <a class="ref" href="#src-b25">[4]</a> <span class="tag c">confirmed</span>.</td></tr>
+<tr><td>Legal</td><td>Ley 32/2006 and RD 1109/2007 <a class="ref" href="#src-l32">[43]</a> <span class="tag c">confirmed</span>:
+<ul>
+<li>A subcontractor must be registered in the REA.</li>
+<li>At least 30% of its staff must be on permanent contracts (the full rate since the 2006–2010 phase-in ended).</li>
+<li>It must have trained staff.</li>
+<li>Every subcontract is entered in the site's subcontracting book.</li>
+<li>Subcontracting is limited to three levels.</li>
+</ul></td><td>Permanent share was 71% in 2019 <a class="ref" href="#src-ei">[18]</a> <span class="tag c">confirmed</span>. Aluco is presumably registered in the REA <span class="tag i">inferred</span>; the registry was not checked (see §22).</td></tr>
+<tr><td>Crews</td><td>Own fitters or labour-only sub-subcontractors <span class="tag i">inferred</span>.</td><td>Aluco uses its own fitters: it advertised for fitters in 2024 and 2025. It has its own fleet. The technical director plans crews <a class="ref" href="#src-li">[28]</a> <a class="ref" href="#src-site">[1]</a> <a class="ref" href="#src-lip">[31]</a> <span class="tag c">confirmed</span>.</td></tr>
+</table>
+
+<h3>Stage 8. Monthly certificates and invoicing</h3>
+<table class="data">
+<tr><th>Aspect</th><th>Norm</th><th>Aluco practice</th></tr>
+<tr><td>Certificate</td><td>Work done is measured monthly with the builder (relación valorada / certificación). The subcontractor invoices the agreed amount less retention. In public main contracts certificates are monthly (LCSP art. 240), and the administration pays 30 days after approval (art. 198) <a class="ref" href="#src-lcsp">[41]</a> <span class="tag c">confirmed</span>.</td><td>Invoicing is listed among the technical director's and a former technician's duties, so certificates are prepared by the technical office <a class="ref" href="#src-lip">[31]</a> <span class="tag c">confirmed</span>.</td></tr>
+</table>
+
+<h3>Stage 9. Snags, handover and after-sales</h3>
+<table class="data">
+<tr><th>Aspect</th><th>Norm</th><th>Aluco practice</th></tr>
+<tr><td>Handover</td><td>Punch list (repasos), final measurement and as-built documentation, including DoPs and maintenance notes <span class="tag i">inferred</span>. LOE art. 17 sets liability at 1 year for finishing defects, 3 years for habitability and 10 years for structure <a class="ref" href="#src-loe">[44]</a> <span class="tag c">confirmed</span>.</td><td>After-sales was among a former technician's duties <a class="ref" href="#src-lip">[31]</a> <span class="tag c">confirmed</span>. The Technal Aluminier guarantee is offered <a class="ref" href="#src-alu">[7]</a> <span class="tag c">confirmed</span>. Reviews are mixed. Some praise repair service; others complain about defects left unresolved for months. The Google rating is 3.8 from 21 reviews <a class="ref" href="#src-gm">[33]</a> <a class="ref" href="#src-tl">[34]</a> <span class="tag c">confirmed</span> / <span class="tag l">likely</span>.</td></tr>
+</table>
+
+<h3>Stage 10. Payment and collection</h3>
+<table class="data">
+<tr><th>Aspect</th><th>Norm</th><th>Aluco practice</th></tr>
+<tr><td>Legal and actual payment days</td><td>The legal maximum is 60 days <a class="ref" href="#src-l3">[40]</a> <span class="tag c">confirmed</span>. In practice, in 2025 <a class="ref" href="#src-pmcm">[39]</a> <span class="tag c">confirmed</span>:
+<ul>
+<li>private companies paid in 67 days on average;</li>
+<li>the public sector in 70 days;</li>
+<li>main contractors paid subcontractors in 87 days.</li>
+</ul>
+60% of suppliers report being forced into terms longer than the law allows, and 89% never or rarely claim late-payment interest <a class="ref" href="#src-pmcm">[39]</a> <span class="tag c">confirmed</span>.</td><td>Trade debtors were 40.9% of sales in 2015, 35.1% in 2018 and 38.7% in 2019, about 128–149 days of sales including VAT. The sector median is 22.6% <a class="ref" href="#src-ecif">[19]</a> <a class="ref" href="#src-bde">[38]</a> <span class="tag c">confirmed</span>. Allowing for 21% VAT and retentions, collection still looks slower than the 87-day subcontractor average <span class="tag i">inferred</span>.</td></tr>
+<tr><td>Funding the gap</td><td>Subcontractors fund themselves through supplier credit, confirming lines and factoring <span class="tag i">inferred</span>.</td><td>Trade creditors were 43.4% of sales in 2019, against a sector median of 11.4%. Aluco largely passes its slow collection on to its suppliers <a class="ref" href="#src-ecif">[19]</a> <a class="ref" href="#src-bde">[38]</a> <span class="tag c">confirmed</span> / <span class="tag i">inferred</span>. ICO-COVID guaranteed loans were taken in 2020 <a class="ref" href="#src-bdns">[25]</a> <span class="tag c">confirmed</span>.</td></tr>
+</table>
+</section>
+
+<section id="financials">
+<h2>14. Financials</h2>
+<p>Full statutory accounts were reviewed for 2015, 2018 and 2019 via EmpresasCIF, which reproduces registry deposits <a class="ref" href="#src-ecif">[19]</a> <span class="tag c">confirmed</span> (ratios below are calculated directly from those figures). Post-2019 visibility is limited to top-line revenue and summary indicators because the 2020–2025 filings are paid items (see §22).</p>
+<table class="data">
+<tr><th>€</th><th>2015</th><th>2018</th><th>2019</th></tr>
+<tr><td>Net sales</td><td>1,795,849</td><td>2,924,417</td><td>3,149,784</td></tr>
+<tr><td>Materials, % of sales</td><td>54.19%</td><td>56.89%</td><td>54.88%</td></tr>
+<tr><td>Personnel, % of sales</td><td>22.68%</td><td>30.19%</td><td>31.57%</td></tr>
+<tr><td>Operating result (EBIT)</td><td>13,964</td><td>213,312</td><td>240,835 (7.65%)</td></tr>
+<tr><td>EBITDA (EBIT + depreciation of €24,435)</td><td>–</td><td>–</td><td>≈265,000 (8.4%) <span class="tag i">inferred</span></td></tr>
+<tr><td>Net profit</td><td>10,473</td><td>148,994</td><td>157,354</td></tr>
+<tr><td>Trade debtors</td><td>733,881</td><td>1,025,835</td><td>1,220,507</td></tr>
+<tr><td>Trade creditors</td><td>822,680</td><td>939,689</td><td>1,368,378</td></tr>
+<tr><td>Cash</td><td>334,959</td><td>151,881</td><td>376,957</td></tr>
+<tr><td>Equity</td><td>254,292</td><td>506,979</td><td>615,733</td></tr>
+<tr><td>Total assets</td><td>1,347,807</td><td>1,629,223</td><td>2,157,230</td></tr>
+<tr><td>Equity / assets</td><td>18.9%</td><td>31.1%</td><td>28.5%</td></tr>
+<tr><td>Long-term financial investments</td><td>3,390 (plus 226,040 in group companies)</td><td>231,689</td><td>292,097</td></tr>
+</table>
+<p>Pre-pandemic profitability expanded faster than revenue while balance-sheet velocity slowed, according to eInforma figures <a class="ref" href="#src-ei">[18]</a> <span class="tag c">confirmed</span>. Sales climbed 22.81% in 2018 and 7.71% in 2019, implying 2017 revenue of about €2.38m <span class="tag i">inferred</span>, while EBIT grew 44.27% and 12.9% over the same two years. ROA stayed in a tight band at 11.39% (2017), 13.09% (2018) and 11.16% (2019), whereas thin equity amplified ROE to 39.19% in 2018 and 34.25% in 2019. Asset turnover slipped from 1.83 to 1.79 and 1.46 as balance-sheet expansion outpaced sales: in 2019 alone, assets increased 32.41% and debt 37.36%, compared with 21.45% equity growth.</p>
+<h3>Sales by year</h3>
+<table class="data">
+<tr><th>Year</th><th>Sales</th><th>Staff</th><th>Source / tag</th></tr>
+<tr><td>2015</td><td>€1.80m</td><td>–</td><td><a class="ref" href="#src-ecif">[19]</a> <span class="tag c">confirmed</span></td></tr>
+<tr><td>2017</td><td>≈€2.38m (derived)</td><td>–</td><td><a class="ref" href="#src-ei">[18]</a> <span class="tag i">inferred</span></td></tr>
+<tr><td>2018</td><td>€2.92m</td><td>–</td><td><a class="ref" href="#src-ecif">[19]</a> <span class="tag c">confirmed</span></td></tr>
+<tr><td>2019</td><td>€3.15m</td><td>28</td><td><a class="ref" href="#src-ecif">[19]</a> <span class="tag c">confirmed</span></td></tr>
+<tr><td>2021</td><td>€2.68m: "lowest in five years" (company)</td><td>28–31 (company)</td><td><a class="ref" href="#src-b25">[4]</a> <span class="tag c">confirmed</span></td></tr>
+<tr><td>2022</td><td>€3.43m (company) / €3.18m (Iberinform)</td><td>27</td><td><a class="ref" href="#src-b25">[4]</a> <span class="tag c">confirmed</span>; <a class="ref" href="#src-cd">[23]</a> <span class="tag l">likely</span></td></tr>
+<tr><td>2023</td><td>€2.56m</td><td>–</td><td><a class="ref" href="#src-cd">[23]</a> <span class="tag l">likely</span></td></tr>
+<tr><td>2024</td><td>€2.86m: "practically recovered" (company)</td><td>–</td><td><a class="ref" href="#src-cd">[23]</a> <span class="tag l">likely</span>; <a class="ref" href="#src-b25">[4]</a> <span class="tag c">confirmed</span></td></tr>
+<tr><td>2025</td><td>€2.73m</td><td>23–24</td><td><a class="ref" href="#src-cd">[23]</a> <span class="tag l">likely</span>; <a class="ref" href="#src-ei">[18]</a> <span class="tag c">confirmed</span></td></tr>
+</table>
+<p>Aluco's self-reported 2022 peak (€3.43m) exceeds Iberinform's figure (€3.18m), suggesting the company figure includes other income or follows a different accounting basis <span class="tag i">inferred</span>. On credit standing, eInforma's "Nota Informa" currently reads "positive" after five adjustments: up on 23 Jul 2024, down on 24 Apr 2025, up on 8 Jul 2025, down on 30 Jul 2026 and up on 1 Aug 2026 <a class="ref" href="#src-ei">[18]</a> <span class="tag c">confirmed</span>.</p>
+<h3>Against the sector (Banco de España, C251, firms with €2–10m sales)</h3>
+<table class="data">
+<tr><th>Ratio</th><th>Aluco 2019</th><th>Sector median 2019 (Q1–Q3)</th><th>Sector median 2024 (Q1–Q3)</th></tr>
+<tr><td>Personnel / sales</td><td>31.6%</td><td>27.1% (19.8–35.6)</td><td>27.1% (19.8–34.8)</td></tr>
+<tr><td>Gross operating result / sales</td><td>≈8.4% (EBITDA)</td><td>6.1% (3.4–11.3)</td><td>8.9% (5.0–14.9)</td></tr>
+<tr><td>Net operating result / sales</td><td>7.6% (EBIT)</td><td>4.4% (2.0–8.4)</td><td>6.9% (3.3–12.3)</td></tr>
+<tr><td>Trade debtors / sales</td><td>38.7%</td><td>22.6% (15.4–31.3)</td><td>20.8% (13.6–29.7)</td></tr>
+<tr><td>Trade creditors / sales</td><td>43.4%</td><td>11.4% (6.9–16.6)</td><td>9.8% (5.8–15.0)</td></tr>
+<tr><td>Equity / total liabilities and equity</td><td>28.5%</td><td>48.6% (29.5–66.5)</td><td>51.7% (34.1–71.4)</td></tr>
+</table>
+<p>Compared against Banco de España benchmarks for C251 firms turning over €2–10m <a class="ref" href="#src-bde">[38]</a> <a class="ref" href="#src-ecif">[19]</a> <span class="tag c">confirmed</span>, Aluco earned an upper-half margin in 2019 on a thin equity base and heavily extended debtors and creditors <span class="tag i">inferred</span>. By comparison, installation-sector peers (F433) posted a 7.8% gross margin in 2024 <a class="ref" href="#src-bde">[38]</a> <span class="tag c">confirmed</span>.</p>
+</section>
+
+
+<section id="payments">
+<h2>15. Payment behaviour and financing</h2>
+<p>Aluco absorbs slow collections from builders largely by delaying payments to its own suppliers. Across 2015–2019, debtor days averaged roughly 128–149 days of VAT-inclusive sales, far above the 87-day mean recorded for Spanish subcontractors in 2025 <a class="ref" href="#src-ecif">[19]</a> <a class="ref" href="#src-pmcm">[39]</a> <span class="tag c">confirmed</span> / <span class="tag i">inferred</span>. Trade creditors exceeded debtors in both 2015 and 2019, indicating that Aluco pays suppliers roughly as slowly as it collects <a class="ref" href="#src-ecif">[19]</a> <span class="tag i">inferred</span>.</p>
+<p>During the 2020 downturn, the firm drew ICO-COVID state-backed credit under scheme SA.56851, securing €80,000 in guaranteed financing on 3 Apr 2020 <a class="ref" href="#src-bdns">[25]</a> <span class="tag c">confirmed</span>. Additional guarantee aid-equivalents of €10,672.90 on 23 Apr 2020 and €10,672.90 + €25,600.94 on 11 Nov 2020 point to further guaranteed loans <a class="ref" href="#src-bdns">[25]</a> <span class="tag c">confirmed</span> whose underlying principal is not published <span class="tag i">inferred</span>.</p>
+<p>No unpaid-supplier lawsuit, enforced payment order or insolvency act appeared in public court or registry records <a class="ref" href="#src-cendoj">[27]</a> <a class="ref" href="#src-dcif">[22]</a> <span class="tag c">confirmed</span>. Commercial default bureaus (RAI/ASNEF Empresas) sit behind paywalls.</p>
+</section>
+
+
+<section id="grants">
+<h2>16. Grants and state aid (BDNS)</h2>
+<p>Direct cash subsidies logged in BDNS total €41,436: €37,436 in hiring incentives and €4,000 under MOVES <a class="ref" href="#src-bdns">[25]</a> <span class="tag c">confirmed</span>. EmpresasCIF also records €12,000 from Red.es on 15 Jul 2022, most likely a Kit Digital voucher, which did not appear in the tax-ID search of BDNS <a class="ref" href="#src-ecif">[19]</a> <span class="tag l">likely</span>. Sister company Morges has no BDNS record <a class="ref" href="#src-bdns">[25]</a> <span class="tag c">confirmed</span>.</p>
+<table class="data">
+<tr><th>Date</th><th>Grantor and programme</th><th>Amount</th><th>Regime</th></tr>
+<tr><td>3 Apr 2020</td><td>ICO, COVID guarantee line</td><td>€80,000 (guaranteed financing)</td><td>State aid SA.56851</td></tr>
+<tr><td>23 Apr 2020</td><td>ICO guarantee, aid-equivalent</td><td>€10,672.90</td><td>de minimis</td></tr>
+<tr><td>11 Nov 2020</td><td>ICO guarantees, aid-equivalent</td><td>€10,672.90 + €25,600.94</td><td>de minimis</td></tr>
+<tr><td>3 Nov 2022</td><td>Comunidad de Madrid, conversion of temporary to permanent contract</td><td>€5,436</td><td>de minimis</td></tr>
+<tr><td>3 Nov 2024</td><td>Fundación de la Energía CM, MOVES III (electric vehicle)</td><td>€4,000</td><td>GBER</td></tr>
+<tr><td>24 Apr 2025</td><td>Comunidad de Madrid, permanent hiring incentives</td><td>€8,000 + €5,500</td><td>de minimis</td></tr>
+<tr><td>18 Jul 2025</td><td>Comunidad de Madrid, permanent hiring</td><td>€5,500</td><td>de minimis</td></tr>
+<tr><td>30 Nov 2026</td><td>Comunidad de Madrid, permanent hiring</td><td>€7,500</td><td>de minimis</td></tr>
+<tr><td>1 Dec 2026</td><td>Comunidad de Madrid, permanent hiring</td><td>€5,500</td><td>de minimis</td></tr>
+</table>
+</section>
+
+
+<section id="litigation">
+<h2>17. Litigation</h2>
+<p>Court exposure is light and dated, with no construction-defect, supplier-debt or insolvency case found <span class="tag c">confirmed</span>. CENDOJ searches for "Aluco Godi" returned eight rulings; only automated summaries were readable because full texts sit behind a captcha, and a follow-up check later on 3 Dec 2026 hit a server error, leaving these entries based on the initial search <a class="ref" href="#src-cendoj">[27]</a> <span class="tag c">confirmed</span>.</p>
+<table class="data">
+<tr><th>Ruling</th><th>Court</th><th>Matter</th><th>Outcome</th></tr>
+<tr><td>SAP M 1023/2020, 17 Jan 2020 (rec. 514/2019)</td><td>Audiencia Provincial de Madrid, on appeal from First Instance no. 5 Valdemoro (26 Apr 2019)</td><td>A comunidad de bienes claimed a 2.5% commission (€8,810.22) for introducing a builder for works for Oproler worth more than €300k</td><td>Aluco ordered to pay €8,810.22 plus interest from 11 Jul 2017; Aluco's appeal dismissed; costs to Aluco</td></tr>
+<tr><td>SAP M 13509/2017, 27 Oct 2017 (rec. 476/2017)</td><td>AP Madrid, from First Instance no. 4 Valdemoro (17 Mar 2017)</td><td>The same claim, first attempt</td><td>Aluco won on the claimant's lack of capacity; costs appeal by the claimant, outcome not retrieved</td></tr>
+<tr><td>STSJ M 9320/2018, 22 Oct 2018 (rec. 489/2018)</td><td>TSJ Madrid, Social</td><td>Disciplinary dismissal for absences</td><td>Dismissal held unfair (improcedente); appeal seeking nullity rejected on form</td></tr>
+<tr><td>STSJ M 10114/2016, 29 Sep 2016 (rec. 1396/2014)</td><td>TSJ Madrid, Contencioso</td><td>An individual v. TEAR Madrid: personal income tax 2008, €66,379.30 assessment plus €40,500 penalty. €300,000 received was described as a loan from Taller Aluco Godi SA to a partner; the Tax Agency had written to Aluco on 9 Feb 2012.</td><td>Not retrieved. Aluco is not a party.</td></tr>
+<tr><td>SAP M 11426/2006, 12 Sep 2006 (rec. 279/2005)</td><td>AP Madrid, from First Instance no. 3 Valdemoro (9 Jun 2004)</td><td>Landlords v. Aluco (tenant): a garage linked to the joinery business changed to storage</td><td>Lease terminated; first ground of appeal rejected</td></tr>
+<tr><td>AAP M 1473/2002; SAP M 16099/1999</td><td>AP Madrid</td><td>Urban lease and closure</td><td>Summaries only</td></tr>
+<tr><td>SAP M 13026/1999</td><td>AP (Segovia matter)</td><td>Segovia council v. Aluco and Viviendas del Eresma</td><td>Both defendants absolved; costs to the council</td></tr>
+</table>
+</section>
+
+
+<section id="ip">
+<h2>18. Trade marks and IP</h2>
+<p>No trade mark registered directly to Taller Aluco Godi SA was found. The registered mark covers only class 37 services rather than class 6 or 19 goods such as windows and metal joinery <a class="ref" href="#src-tm">[24]</a> <span class="tag c">confirmed</span> (expiry date <span class="tag i">inferred</span>).</p>
+<table class="data">
+<tr><th>Mark</th><th>Number</th><th>Holder</th><th>Class</th><th>Dates</th><th>Status</th></tr>
+<tr><td>TALLERES ALUCO GODI ALUMINIO HIERRO ACERO. Mixed mark, dark blue; letters with special graphics, underlined or framed (Vienna 27.05.01, 27.05.11).</td><td>OEPM M-3500077</td><td>Metálica de Inversiones Morges SL, Av. Córdoba 3, Valdemoro</td><td>37: aluminium repair and installation services</td><td>
+<ul>
+<li>Filed 3 Mar 2014</li>
+<li>Published 14 Mar 2014</li>
+<li>Granted 24 Jun 2014 (BOPI 1 Jul 2014)</li>
+<li>Renewed 26 Jul 2024 (BOPI 2 Aug 2024)</li>
+</ul></td><td>In force, probably until 3 Mar 2034</td></tr>
+</table>
+<p>Direct queries to the OEPM portal returned HTTP 403, and EUIPO was not checked (§22).</p>
+</section>
+
+
+<section id="digital">
+<h2>19. Domains, web, social and reviews</h2>
+<table class="data">
+<tr><th>Item</th><th>Finding</th><th>Source / tag</th></tr>
+<tr><td>Domain</td><td>alucogodi.es, with www and webmail subdomains. No alucogodi.com or similar domains resolve to it <span class="tag i">inferred</span>. The .es registrar whois is not public.</td><td><a class="ref" href="#src-dns">[35]</a> <span class="tag c">confirmed</span></td></tr>
+<tr><td>Hosting</td><td>A 141.94.241.58, an OVH server (NS ns3208354.ip-141-94-241.eu and sdns2.ovh.net). Apache with Plesk and PHP 8.5; WordPress with one admin user, "alucoadmin".</td><td><a class="ref" href="#src-dns">[35]</a> <a class="ref" href="#src-site">[1]</a> <span class="tag c">confirmed</span></td></tr>
+<tr><td>Email</td><td>MX mail.alucogodi.es (self-hosted on the same server). SPF authorises the server and marketiweb.com.</td><td><a class="ref" href="#src-dns">[35]</a> <span class="tag c">confirmed</span></td></tr>
+<tr><td>TLS history</td><td>Let's Encrypt certificates since 5 Feb 2019; 78 logged</td><td><a class="ref" href="#src-dns">[35]</a> <span class="tag c">confirmed</span></td></tr>
+<tr><td>Site content</td><td>65 pages, 7 news posts and 593 media files.
+<ul>
+<li>New website announced 5 Jan 2021.</li>
+<li>LinkedIn page announced 2 Apr 2024.</li>
+<li>Aluminier post 12 Jun 2025.</li>
+<li>Mobile version 14 Jul 2025.</li>
+<li>2025 brochure 7 May 2026.</li>
+<li>Mayor's visit 14 Oct 2026.</li>
+</ul>
+Projects were published in batches in Nov 2022, Apr and Jul 2024, Jun and Nov 2025, and May, Oct and Nov 2026.</td><td><a class="ref" href="#src-site">[1]</a> <a class="ref" href="#src-projects">[3]</a> <span class="tag c">confirmed</span></td></tr>
+<tr><td>LinkedIn</td><td>"Talleres Aluco Godi" company page, active since Apr 2024. It posts finished jobs, awards, job adverts and a Christmas 2027 calendar. 11–50 employees band.</td><td><a class="ref" href="#src-li">[28]</a> <span class="tag c">confirmed</span></td></tr>
+<tr><td>Google</td><td>"ALUCO GODI", Av. de Córdoba 3: 3.8 stars from 21 ratings</td><td><a class="ref" href="#src-gm">[33]</a> <span class="tag c">confirmed</span></td></tr>
+<tr><td>Other reviews</td><td>Trustlocal: 7.2/10 from 25 reviews ("Bien", 3.5). Aggregators (esopiniones, yably, cylex) show 3.1–3.8/5. Snippets praise a repair technician and complain of door, glass and shutter installs left unresolved for months. These are consumer jobs, not builder work.</td><td><a class="ref" href="#src-tl">[34]</a> <span class="tag c">confirmed</span>; others search snippets <span class="tag l">likely</span></td></tr>
+<tr><td>Press</td><td>eInforma records the last press article as 14 Jul 2011</td><td><a class="ref" href="#src-ei">[18]</a> <span class="tag c">confirmed</span></td></tr>
+</table>
+</section>
+
+
+<section id="competitors">
+<h2>20. Competitors and industry context</h2>
+<table class="data">
+<tr><th>Firm</th><th>Location</th><th>Registry facts (re-checked 3 Dec 2026)</th><th>Size (earlier reading)</th><th>Notes</th></tr>
+<tr><td>Ferrando Garijo SA (Ferga)</td><td>Getafe</td><td>A28846954; founded 6 May 1983; CNAE 2512; 70 employees; joint-and-several administrators; audited <a class="ref" href="#src-empc">[37]</a> <span class="tag c">confirmed</span></td><td>About €14–19m in sales 2023–25 (Cinco Días) <span class="tag l">likely</span></td><td>Schüco and Wicona curtain walls; a league above Aluco <span class="tag l">likely</span></td></tr>
+<tr><td>Aluminio de Pinto SL</td><td>Getafe (P.I. Carpetania)</td><td>B81869190; founded 4 Dec 1997; CNAE 2512 <a class="ref" href="#src-empc">[37]</a> <span class="tag c">confirmed</span></td><td>€3.06m (2025), €2.86m (2024), €3.75m (2023); 26 staff (Cinco Días) <span class="tag l">likely</span></td><td>Closest peer by size; also Technal <span class="tag l">likely</span></td></tr>
+<tr><td>Micro firms in Valdemoro, Pinto, Getafe, Ciempozuelos and Aranjuez</td><td>South Madrid</td><td>Not re-checked</td><td>Under €1m</td><td>Retail and refurbishment, not builder packages <span class="tag i">inferred</span></td></tr>
+</table>
+<p>Two industry pressures directly shape Aluco's financial profile. First, Spanish subcontractors wait 87 days on average for payment from main contractors, well beyond the 60-day legal cap <a class="ref" href="#src-pmcm">[39]</a> <span class="tag c">confirmed</span>, driving the stretched working capital shown in §14. Second, raw-material shocks hit private subcontracts hardest: while RDL 3/2022 permitted exceptional price revisions on public works contracts during the 2021–22 aluminium price surge <a class="ref" href="#src-rdl3">[42]</a> <span class="tag c">confirmed</span>, fixed-price private subcontracts had no such relief <span class="tag i">inferred</span>, which may explain Aluco's 2021 sales trough and margin pressure <span class="tag i">inferred</span>.</p>
+<p>Regulation and distribution reinforce a multi-system operating model. CTE DB-HE 2019 makes thermal-break frames standard in Madrid, pushing project specifications toward higher-performance series <a class="ref" href="#src-cte">[45]</a> <span class="tag l">likely</span>. Because major Spanish system houses (Cortizo, Technal, Strugal, Exlabesa, Itesal) sell through networks of independent fabricators such as Aluco, system choice is often dictated by the architect <a class="ref" href="#src-projects">[3]</a> <span class="tag i">inferred</span>.</p>
+</section>
+
+
+<section id="conflicts">
+<h2>21. Conflicts between sources and corrections</h2>
+<table class="data">
+<tr><th>Topic</th><th>Versions</th><th>Assessment</th></tr>
+<tr><td>Founding year</td><td>1971 (brochures 2022 and 2025); 1973 (website); 1978 (incorporation as SA)</td><td>Activity began in the early 1970s; the SA dates from 1978 <span class="tag c">confirmed</span></td></tr>
+<tr><td>Move to El Prado</td><td>1997 (brochures); 2004 (website); office change published 2005</td><td>Probably a phased move <span class="tag i">inferred</span></td></tr>
+<tr><td>Address</td><td>Av. Córdoba 1-B (BORME, Cadastre) vs no. 3 (website, trade mark, Google)</td><td>Same plant; "3" is probably the estate's original lot numbering <span class="tag i">inferred</span></td></tr>
+<tr><td>Castellana 200 builder</td><td>Construcía (website) vs COMSA, with architect Broadway Malyan (2025 brochure)</td><td>Unresolved; possibly different phases <span class="tag i">inferred</span></td></tr>
+<tr><td>Arturo Soria year</td><td>2021 (website) vs 2024 (2025 brochure)</td><td>Unresolved</td></tr>
+<tr><td>2010 administrators</td><td>Earlier notes said "joint"</td><td>BORME says joint-and-several ("Adm. Solid.") <a class="ref" href="#src-bo10">[9]</a> <span class="tag c">confirmed</span></td></tr>
+<tr><td>CNAE</td><td>2512 (most) vs 2514 (eInforma)</td><td>2512 <span class="tag c">confirmed</span></td></tr>
+<tr><td>2022 sales</td><td>€3.43m (company) vs €3.18m (Iberinform)</td><td>Different bases <span class="tag i">inferred</span></td></tr>
+<tr><td>Av. del Planetario job</td><td>Labelled "Only You" in the 2022 brochure</td><td>Probably Planetario R2, 108 homes <a class="ref" href="#src-fg">[36]</a> <span class="tag l">likely</span></td></tr>
+</table>
+</section>
+
+
+<section id="gaps">
+<h2>22. Gaps and paid items</h2>
+<p>The following records were not obtained during public-source collection:</p>
+<ul>
+<li>full accounts for 2016–2017 and 2020–2025;</li>
+<li>shareholder list;</li>
+<li>Land Registry ownership of parcels 3869051VK4436N and 3869049VK4436N;</li>
+<li>Morges's accounts and current capital (eInforma refused with HTTP 429);</li>
+<li>REA registration number;</li>
+<li>a full search of the Plataforma de Contratación;</li>
+<li>OEPM and EUIPO direct searches (OEPM refused with HTTP 403);</li>
+<li>full texts of court rulings (captcha);</li>
+<li>Wayback Machine history (no response);</li>
+<li>whois for the .es domain (not public);</li>
+<li>headcount by role;</li>
+<li>contract terms with any builder.</li>
+</ul>
+<p>Paid filings that would close the core financial and property gaps (prices before VAT):</p>
+<ul>
+<li>Infoempresa annual accounts: €11.95 per company per year (Aluco and Morges).</li>
+<li>Infoempresa full financial report: €39.95.</li>
+<li>Land Registry simple note (nota simple): €9.02 per property.</li>
+<li>eInforma company report: from about €15.</li>
+</ul>
+</section>
+
+<section id="sources">
+<h2>23. Sources</h2>
+<p>All accessed on 3 December 2026 unless noted. "Registry-derived" aggregators reproduce Registro Mercantil and BORME data.</p>
+<ol>
+<li id="src-site">Aluco Godi website: home, history, plant, machinery, services, legal notice and contact pages (WordPress REST API pull). alucogodi.es, retrieved 3 Dec 2026. <a href="https://alucogodi.es/">https://alucogodi.es/</a></li>
+<li id="src-hist">Nuestra historia. alucogodi.es, retrieved 3 Dec 2026. <a href="https://alucogodi.es/trabajos/quienes/historia/">https://alucogodi.es/trabajos/quienes/historia/</a></li>
+<li id="src-projects">Project pages (41) under /trabajos/trabajos/, labelled fields: builder, architect, address, year, system house, glass, composite. alucogodi.es, retrieved 3 Dec 2026. <a href="https://alucogodi.es/wp-json/wp/v2/pages">https://alucogodi.es/wp-json/wp/v2/pages</a></li>
+<li id="src-b25">Company brochure, December 2025 (PDF; file created 14 Nov 2025, uploaded May 2026). alucogodi.es. <a href="https://alucogodi.es/wp-content/uploads/2026/05/DOSSIER-2025-Diciembre.pdf">PDF on alucogodi.es (wp-content/uploads)</a></li>
+<li id="src-b22">Company brochure, January 2022 (PDF, uploaded 11 Nov 2022), with package values per job. alucogodi.es. <a href="https://alucogodi.es/wp-content/uploads/2022/11/DOSSIER-Enero-2022.pdf">PDF on alucogodi.es (wp-content/uploads)</a></li>
+<li id="src-ce">CE marking card, EN 14351-1, 'Serie 300 EUR' sliding window. alucogodi.es, uploaded 4 Jan 2021. <a href="https://alucogodi.es/wp-content/uploads/2021/01/marcadoce.jpg">https://alucogodi.es/wp-content/uploads/2021/01/marcadoce.jpg</a></li>
+<li id="src-alu">Post 'Nuevo miembro de la red Aluminier de Technal' (12 Jun 2025). alucogodi.es. <a href="https://alucogodi.es/nuevo-aluminier/">https://alucogodi.es/nuevo-aluminier/</a></li>
+<li id="src-mayor">Post on visit of the Mayor of Valdemoro (14 Oct 2026). alucogodi.es. <a href="https://alucogodi.es/visita-del-alcalde-de-valdemoro/">https://alucogodi.es/visita-del-alcalde-de-valdemoro/</a></li>
+<li id="src-bo10">BORME-A no. 11, 19 Jan 2010, act 18251 (re-election, joint-and-several administrators). Boletín Oficial del Registro Mercantil. <a href="https://www.boe.es/borme/dias/2010/01/19/pdfs/BORME-A-2010-11-28.pdf">https://www.boe.es/borme/dias/2010/01/19/pdfs/BORME-A-2010-11-28.pdf</a></li>
+<li id="src-bo11a">BORME-A no. 13, 20 Jan 2011, act 22130 (cessations, sole administrator, new bylaws). BORME. <a href="https://www.boe.es/borme/dias/2011/01/20/pdfs/BORME-A-2011-13-28.pdf">https://www.boe.es/borme/dias/2011/01/20/pdfs/BORME-A-2011-13-28.pdf</a></li>
+<li id="src-bo11b">BORME-A no. 18, 27 Jan 2011, acts 35208 (Aluco) and 35215 (Morges): proxy appointment. BORME. <a href="https://www.boe.es/borme/dias/2011/01/27/pdfs/BORME-A-2011-18-28.pdf">https://www.boe.es/borme/dias/2011/01/27/pdfs/BORME-A-2011-18-28.pdf</a></li>
+<li id="src-bo11c">BORME-A no. 168, 2 Sep 2011, act 360018 (registered office moved). BORME. <a href="https://www.boe.es/borme/dias/2011/09/02/pdfs/BORME-A-2011-168-28.pdf">https://www.boe.es/borme/dias/2011/09/02/pdfs/BORME-A-2011-168-28.pdf</a></li>
+<li id="src-bo15">BORME-A no. 224, 24 Nov 2015, act 475068 (re-election). BORME. <a href="https://www.boe.es/borme/dias/2015/11/24/pdfs/BORME-A-2015-224-28.pdf">https://www.boe.es/borme/dias/2015/11/24/pdfs/BORME-A-2015-224-28.pdf</a></li>
+<li id="src-bo20">BORME-A no. 216, 10 Nov 2020, act 384233 (re-election). BORME. <a href="https://www.boe.es/borme/dias/2020/11/10/pdfs/BORME-A-2020-216-28.pdf">https://www.boe.es/borme/dias/2020/11/10/pdfs/BORME-A-2020-216-28.pdf</a></li>
+<li id="src-bo25">BORME-A no. 204, 24 Oct 2025, act 466991 (re-election). BORME. <a href="https://www.boe.es/borme/dias/2025/10/24/pdfs/BORME-A-2025-204-28.pdf">https://www.boe.es/borme/dias/2025/10/24/pdfs/BORME-A-2025-204-28.pdf</a></li>
+<li id="src-ie">Taller Aluco Godi SA: registry history incl. pre-2009 acts and accounts deposits. Infoempresa (registry-derived), retrieved 3 Dec 2026. <a href="https://www.infoempresa.com/es-es/es/empresa/taller-aluco-godi-sa">https://www.infoempresa.com/es-es/es/empresa/taller-aluco-godi-sa</a></li>
+<li id="src-iem">Metálica de Inversiones Morges SL. Infoempresa (registry-derived), retrieved 3 Dec 2026. <a href="https://www.infoempresa.com/es-es/es/empresa/metalica-de-inversiones-morges-sl">https://www.infoempresa.com/es-es/es/empresa/metalica-de-inversiones-morges-sl</a></li>
+<li id="src-ei">Taller Aluco Godi SA: ratios 2017–2019, staff, rating changes, functional roles. eInforma / Informa D&B (registry-derived), retrieved 3 Dec 2026. <a href="https://www.einforma.com/informacion-empresa/taller-aluco-godi">https://www.einforma.com/informacion-empresa/taller-aluco-godi</a></li>
+<li id="src-ecif">Taller Aluco Godi SA: filed balance sheets and P&amp;L 2015, 2018, 2019; grants list. EmpresasCIF (registry-derived), retrieved 3 Dec 2026. <a href="https://www.empresascif.com/empresa/taller-aluco-godi-sa/">https://www.empresascif.com/empresa/taller-aluco-godi-sa/</a></li>
+<li id="src-emp">Taller Aluco Godi SA company card (staff, sales band). Empresia, retrieved 3 Dec 2026. <a href="https://www.empresia.es/empresa/taller-aluco-godi/">https://www.empresia.es/empresa/taller-aluco-godi/</a></li>
+<li id="src-empm">Metálica de Inversiones Morges SL company card (CIF B85512812, CNAE 6820, incorporated 14 Aug 2008). Empresia, retrieved 3 Dec 2026. <a href="https://www.empresia.es/empresa/metalica-de-inversiones-morges/">https://www.empresia.es/empresa/metalica-de-inversiones-morges/</a></li>
+<li id="src-dcif">Taller Aluco Godi SA / Morges registry acts. DatosCif and BormeAPI, retrieved 3 Dec 2026. <a href="https://www.datoscif.es/empresa/taller-aluco-godi-sa">https://www.datoscif.es/empresa/taller-aluco-godi-sa</a></li>
+<li id="src-cd">Taller Aluco Godi SA: sales and staff 2022–2025 (Iberinform data). Read 2–3 Dec 2026; refused re-fetch (403) later on 3 Dec. Cinco Días company directory. <a href="https://cincodias.elpais.com/directorio-empresas/empresa/337353/taller-aluco-godi">https://cincodias.elpais.com/directorio-empresas/empresa/337353/taller-aluco-godi</a></li>
+<li id="src-tm">Trademark M-3500077 'TALLERES ALUCO GODI ALUMINIO HIERRO ACERO' (class 37), BOPI history. Empresia, citing OEPM/BOPI, retrieved 3 Dec 2026. <a href="https://www.empresia.es/distintivo/talleres-aluco-godi-aluminio-hierro-acero/oepm/m-3500077/">https://www.empresia.es/distintivo/talleres-aluco-godi-aluminio-hierro-acero/oepm/m-3500077/</a></li>
+<li id="src-bdns">Grants and state aid, NIF A28516391 and B85512812 (concessions, state aid, de minimis). BDNS / Infosubvenciones API, queried 3 Dec 2026. <a href="https://www.infosubvenciones.es/bdnstrans/GE/es/concesiones">https://www.infosubvenciones.es/bdnstrans/GE/es/concesiones</a></li>
+<li id="src-cat">Cadastre: Consulta_DNPRC for 3869051VK4436N and 3869049VK4436N; INSPIRE AD and BU datasets for Valdemoro (28161). Dirección General del Catastro, queried 3 Dec 2026. <a href="https://www.sedecatastro.gob.es/">https://www.sedecatastro.gob.es/</a></li>
+<li id="src-cendoj">Court rulings naming Aluco Godi (8 hits; summaries only, full text behind captcha). CENDOJ, Consejo General del Poder Judicial, searched 3 Dec 2026. <a href="https://www.poderjudicial.es/search/">https://www.poderjudicial.es/search/</a></li>
+<li id="src-li">Talleres Aluco Godi company page and posts (backlog post 17 Jun 2026; 39 homes Vallecas; Tryp Atocha; job ads). LinkedIn, public pages via search, Dec 2026. <a href="https://es.linkedin.com/company/talleres-aluco-godi">https://es.linkedin.com/company/talleres-aluco-godi</a></li>
+<li id="src-liv">Post: 'OBRA FINALIZADA | 39 VIVIENDAS EN EL ENSANCHE DE VALLECAS'. LinkedIn. <a href="https://es.linkedin.com/posts/talleres-aluco-godi_alucogodi-copcisa-exlabesa-activity-7517928225902067712-ILyS">https://es.linkedin.com/posts/talleres-aluco-godi_alucogodi-copcisa-exlabesa-activity-7517928225902067712-ILyS</a></li>
+<li id="src-lib">Post: new awards (Copcisa, OHLA, Altagama, Quatrorezo), 17 Jun 2026. LinkedIn. <a href="https://es.linkedin.com/posts/talleres-aluco-godi_construcci%C3%B3n-arquitectura-fachadas-activity-7473048977173745665-16Go">https://es.linkedin.com/posts/talleres-aluco-godi_construcci%C3%B3n-arquitectura-fachadas-activity-7473048977173745665-16Go</a></li>
+<li id="src-lip">Public LinkedIn profiles of staff (professional roles only). LinkedIn via search snippets, Dec 2026. <a href="https://es.linkedin.com/">https://es.linkedin.com/</a></li>
+<li id="src-dir">Old address 'Pol. Ind. El Prado, naves 52-53, 28340 Valdemoro'. Citiservi and Casahogar directories. <a href="https://www.citiservi.es/madrid/taller-aluco-godi-s-pol-ind-prado-naves-52-53-valdemoro__10176961_613.html">https://www.citiservi.es/madrid/taller-aluco-godi-s-pol-ind-prado-naves-52-53-valdemoro__10176961_613.html</a></li>
+<li id="src-gm">Google Maps place card: rating 3.8 (21 ratings), opening hours. Google, via places search, 3 Dec 2026. <a href="https://www.google.com/maps/search/ALUCO+GODI+Valdemoro">https://www.google.com/maps/search/ALUCO+GODI+Valdemoro</a></li>
+<li id="src-tl">Trustlocal listing: 7.2/10 from 25 reviews. Trustlocal, retrieved 3 Dec 2026. <a href="https://trustlocal.es/madrid/valdemoro/carpintero/aluco-godi/">https://trustlocal.es/madrid/valdemoro/carpintero/aluco-godi/</a></li>
+<li id="src-dns">DNS (A, MX, NS, SPF) and certificate transparency for alucogodi.es; HTTP headers. Google DNS-over-HTTPS, crt.sh, direct request, 3 Dec 2026. <a href="https://crt.sh/?q=alucogodi.es">https://crt.sh/?q=alucogodi.es</a></li>
+<li id="src-fg">Planetario R2: 108 homes, Av. del Planetario / C. Meneses, 2015–2019, developer Amenábar. FG arquitectos. <a href="https://fgestudio.es/planetario-r2/">https://fgestudio.es/planetario-r2/</a></li>
+<li id="src-empc">Ferrando Garijo SA and Aluminio de Pinto SL company cards. Empresia, retrieved 3 Dec 2026. <a href="https://www.empresia.es/empresa/ferrando-garijo/">https://www.empresia.es/empresa/ferrando-garijo/</a></li>
+<li id="src-bde">Ratios sectoriales de las sociedades no financieras (RSE), CNAE C251 and F433, size €2–10m, 2019 and 2024. Banco de España, Central de Balances. <a href="https://app.bde.es/rss_www/">https://app.bde.es/rss_www/</a></li>
+<li id="src-pmcm">Informe sobre Morosidad: Estudio Plazos de Pago en España 2025 (Apr 2026). Plataforma Multisectorial contra la Morosidad. <a href="https://pmcm.es/wp-content/uploads/2026/04/Informe-Morosidad-2025_PMcM-VF.pdf">https://pmcm.es/wp-content/uploads/2026/04/Informe-Morosidad-2025_PMcM-VF.pdf</a></li>
+<li id="src-l3">Ley 3/2004, de 29 de diciembre, medidas de lucha contra la morosidad (as amended by Ley 15/2010). BOE. <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2004-21591">https://www.boe.es/buscar/act.php?id=BOE-A-2004-21591</a></li>
+<li id="src-lcsp">Ley 9/2017 de Contratos del Sector Público (arts. 103, 192–193, 198, 215–217, 240). BOE. <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902">https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902</a></li>
+<li id="src-rdl3">Real Decreto-ley 3/2022 (exceptional price revision in public works). BOE. <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2022-3274">https://www.boe.es/buscar/act.php?id=BOE-A-2022-3274</a></li>
+<li id="src-l32">Ley 32/2006 reguladora de la subcontratación en el sector de la construcción; RD 1109/2007. BOE. <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2006-18205">https://www.boe.es/buscar/act.php?id=BOE-A-2006-18205</a></li>
+<li id="src-loe">Ley 38/1999 de Ordenación de la Edificación (art. 17, liability periods). BOE. <a href="https://www.boe.es/buscar/act.php?id=BOE-A-1999-21567">https://www.boe.es/buscar/act.php?id=BOE-A-1999-21567</a></li>
+<li id="src-cte">Código Técnico de la Edificación, DB-HE (2019 update). Ministerio de Vivienda / BOE. <a href="https://www.codigotecnico.org/">https://www.codigotecnico.org/</a></li>
+<li id="src-ret">Trade guides on 5% retention in subcontracts and its release after the guarantee year. BuildGets; Motor de Presupuestos. <a href="https://www.buildgets.com/retencion-garantia-obra.php">https://www.buildgets.com/retencion-garantia-obra.php</a></li>
+<li id="src-lead">Trade sources on lacquered-profile and window lead times (Cortizo stock warehouse; fabricator quotes). Ayuntamiento de Manzanares news; fabricator websites. <a href="https://www.manzanares.es/actualidad/noticias/cortizo-contara-con-almacen-stock-manzanares">https://www.manzanares.es/actualidad/noticias/cortizo-contara-con-almacen-stock-manzanares</a></li>
+<li id="src-rolece">ROLECE (state register of bidders) consulted by the owner's side; no classification in force on 3 Dec 2026. Ministerio de Hacienda, screenshot 3 Dec 2026. <a href="https://registrodelicitadores.gob.es/">https://registrodelicitadores.gob.es/</a></li>
+</ol>
+</section>
+
+</body></html>
