@@ -469,7 +469,730 @@ canvas, svg, img {
     color: #fff;
   }
 }
-</style></head><body>
+</style>
+<style id="mobile-opt">
+/* mobile-opt: layout only */
+html { overflow-x: clip; }
+img, video, canvas { max-width: 100%; height: auto; }
+section, figure, nav, .calc { max-width: 100%; min-width: 0; }
+.cite, .cite a, a.cite, sup.cite a {
+  position: relative;
+  padding: 0.15em 0.22em;
+}
+.cite::after, .cite a::after, a.cite::after, sup.cite a::after {
+  content: "";
+  position: absolute;
+  inset: -10px -8px;
+}
+ol.sources li, ol.sources a, #sources a { overflow-wrap: anywhere; word-break: break-word; }
+
+.tbl-scroll-outer, .fig-scroll-outer { position: relative; max-width: 100%; }
+.tbl-scroll, .fig-scroll {
+  max-width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  overscroll-behavior-x: contain;
+}
+.tbl-scroll-outer.is-scrollable::after,
+.fig-scroll-outer.is-scrollable::after {
+  content: "";
+  position: absolute;
+  top: 0; right: 0; bottom: 0;
+  width: 2rem;
+  pointer-events: none;
+  background: linear-gradient(to right, transparent, color-mix(in srgb, var(--bg) 55%, transparent) 35%, var(--bg) 90%);
+  box-shadow: inset -18px 0 16px -12px rgba(0,0,0,0.12);
+  z-index: 4;
+}
+.tbl-scroll-outer.at-end::after,
+.fig-scroll-outer.at-end::after { opacity: 0; }
+.tbl-scroll table {
+  display: table;
+  width: max-content;
+  min-width: 100%;
+  margin: 0;
+  overflow: visible;
+}
+.tbl-scroll th:first-child,
+.tbl-scroll td:first-child {
+  position: sticky;
+  left: 0;
+  z-index: 2;
+  background: #fff;
+  box-shadow: 4px 0 8px -4px rgba(26, 25, 24, 0.18);
+}
+.tbl-scroll th:first-child { z-index: 3; background: var(--surface); }
+
+.toc-toggle { display: none; font-family: var(--sans); cursor: pointer; }
+.back-to-top {
+  position: fixed;
+  right: 12px;
+  bottom: 16px;
+  z-index: 50;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 0.5rem 0.85rem;
+  background: var(--ink);
+  color: var(--bg);
+  border: 1px solid var(--ink);
+  border-radius: 2px;
+  font: 500 0.8125rem/1 var(--sans);
+  box-shadow: 0 4px 16px rgba(26, 25, 24, 0.22);
+}
+.back-to-top.show { display: inline-flex; }
+.back-to-top:hover { background: var(--accent); color: #fff; border-color: var(--accent); }
+
+@media (max-width: 767px) {
+  body {
+    font-size: 16.5px;
+    line-height: 1.58;
+    padding: 1.1rem 16px 4.5rem;
+    max-width: 100%;
+  }
+  h1 { font-size: 1.7rem; line-height: 1.18; }
+  h2 { font-size: 1.32rem; }
+  h3 { font-size: 1.12rem; }
+  nav {
+    display: block;
+    margin: 1rem -16px 1.5rem;
+    padding: 0;
+    overflow: visible;
+    white-space: normal;
+  }
+  nav .toc-toggle {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    min-height: 44px;
+    padding: 0 16px;
+    background: transparent;
+    border: 0;
+    border-radius: 0;
+    font: 600 0.75rem/1 var(--sans);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+  nav .toc-toggle::after {
+    content: "";
+    width: 0.45rem;
+    height: 0.45rem;
+    border-right: 2px solid currentColor;
+    border-bottom: 2px solid currentColor;
+    transform: rotate(45deg);
+    margin-top: -3px;
+  }
+  nav.toc-open .toc-toggle::after {
+    transform: rotate(-135deg);
+    margin-top: 3px;
+  }
+  nav > a { display: none; }
+  nav.toc-open {
+    box-shadow: 0 10px 24px rgba(26, 25, 24, 0.08);
+    max-height: 70vh;
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+  nav.toc-open > a {
+    display: block;
+    white-space: normal;
+    text-transform: none;
+    letter-spacing: 0;
+    font-size: 0.9375rem;
+    font-weight: 500;
+    padding: 12px 16px;
+    min-height: 44px;
+    line-height: 1.35;
+    border-bottom: 0;
+  }
+  section[id], h2, h3, h4, ol.sources li[id] { scroll-margin-top: 3.5rem; }
+  .tag { max-width: 100%; }
+  p, li, td { overflow-wrap: break-word; }
+
+  table.stack-cards,
+  table.stack-cards tbody,
+  table.stack-cards tfoot {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    overflow: visible;
+    border: 0;
+    background: transparent;
+    border-top: 0;
+    border-bottom: 0;
+  }
+  table.stack-cards thead,
+  table.stack-cards tr.stack-header { display: none !important; }
+  table.stack-cards tr {
+    display: block;
+    background: #fff;
+    border: 1px solid var(--rule);
+    margin: 0 0 10px;
+    padding: 0.5rem 0.7rem 0.5rem;
+  }
+  table.stack-cards th,
+  table.stack-cards td {
+    display: block;
+    width: 100%;
+    border: 0;
+    padding: 0.16rem 0 0;
+    text-align: left;
+    white-space: normal;
+    line-height: 1.4;
+  }
+  table.stack-cards td:first-child,
+  table.stack-cards th:first-child,
+  table.stack-cards td.card-title {
+    font-weight: 600;
+    font-size: 0.98rem;
+    line-height: 1.3;
+    padding: 0 0 0.18rem;
+  }
+  table.stack-cards td:first-child::before,
+  table.stack-cards th:first-child::before,
+  table.stack-cards td.card-title::before {
+    content: none !important;
+    display: none !important;
+  }
+  table.stack-cards td::before,
+  table.stack-cards th::before {
+    display: inline;
+    content: attr(data-label) "\00a0";
+    font-weight: 600;
+    font-size: 0.65rem;
+    letter-spacing: 0.03em;
+    text-transform: uppercase;
+    color: var(--muted);
+    line-height: 1.25;
+    margin: 0 0.4rem 0 0;
+  }
+  table.stack-cards td.card-src {
+    padding-top: 0.22rem;
+    line-height: 1.45;
+  }
+  table.stack-cards td.card-src::before {
+    content: none !important;
+    display: none !important;
+  }
+  table.stack-kv td::before,
+  table.stack-kv th::before {
+    content: none !important;
+    display: none !important;
+  }
+  table.stack-kv td:first-child,
+  table.stack-kv td.card-title {
+    font-weight: 600;
+    font-size: 0.98rem;
+    padding: 0 0 0.12rem;
+  }
+  table.stack-kv td:not(:first-child):not(.card-src) {
+    padding: 0 0 0.12rem;
+    font-weight: 400;
+  }
+  table.stack-cards tbody tr:hover td { background: transparent; }
+
+  /* Calculator */
+  .calc { padding: 0.5rem 0 1rem; }
+  .calc > p {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0.7rem;
+    max-width: none;
+  }
+  .calc label { display: block; font-size: 0.9375rem; }
+  .calc input[type=number],
+  #R0 {
+    display: block;
+    width: 100%;
+    max-width: none;
+    min-height: 44px;
+    font-size: 16px;
+    margin: 0.35rem 0 0;
+    padding: 0.55rem 0.7rem;
+  }
+  .calc-presets {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 0.5rem;
+  }
+  .calc-presets button,
+  .calc button,
+  button {
+    width: 100%;
+    min-height: 44px;
+    margin: 0;
+    font-size: 0.9375rem;
+  }
+  .calc label:has(#weighted) {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    min-height: 44px;
+  }
+  #weighted,
+  input[type=checkbox] {
+    width: 1.25rem;
+    height: 1.25rem;
+    min-width: 1.25rem;
+    accent-color: var(--accent);
+  }
+
+  table.calc-cards,
+  table.calc-cards tbody,
+  table.calc-cards tfoot {
+    display: block;
+    width: 100%;
+    overflow: visible;
+    border: 0;
+    background: transparent;
+    border-top: 0;
+    border-bottom: 0;
+  }
+  table.calc-cards thead { display: none !important; }
+  table.calc-cards tbody tr {
+    display: grid;
+    grid-template-columns: 44px 1fr;
+    column-gap: 0.55rem;
+    background: #fff;
+    border: 1px solid var(--rule);
+    border-top: 2px solid var(--rule-strong);
+    margin: 0 0 0.9rem;
+    padding: 0.75rem 0.85rem 0.85rem;
+  }
+  table.calc-cards tbody td {
+    display: block;
+    width: auto;
+    border: 0;
+    padding: 0.15rem 0;
+    text-align: left;
+    white-space: normal;
+  }
+  table.calc-cards tbody td:nth-child(1) {
+    grid-column: 1;
+    grid-row: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    min-width: 44px;
+  }
+  table.calc-cards tbody td:nth-child(2) {
+    grid-column: 2;
+    grid-row: 1;
+    font-weight: 600;
+    font-size: 1rem;
+    line-height: 1.35;
+    display: flex;
+    align-items: center;
+  }
+  table.calc-cards tbody td:nth-child(3) {
+    grid-column: 1 / -1;
+    padding-top: 0.45rem;
+  }
+  table.calc-cards tbody td:nth-child(4),
+  table.calc-cards tbody td.out {
+    grid-column: 1 / -1;
+    font-size: 1.2rem;
+    font-weight: 600;
+    padding-top: 0.55rem;
+    color: var(--accent);
+    white-space: nowrap;
+  }
+  table.calc-cards tbody td:nth-child(4)::before {
+    display: block;
+    content: "€/yr";
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 0.15rem;
+  }
+  table.calc-cards label {
+    display: block;
+    margin: 0.65rem 0 0;
+    font-size: 0.9rem;
+    color: var(--muted);
+    max-width: none;
+  }
+  table.calc-cards input[type=number] {
+    display: block;
+    width: 100%;
+    min-height: 44px;
+    font-size: 16px;
+    margin: 0.3rem 0 0;
+  }
+
+  .input-suffix {
+    display: flex;
+    align-items: center;
+    gap: 0.45rem;
+    width: 100%;
+  }
+  .input-suffix input[type=number] { flex: 1 1 auto; width: auto; margin-top: 0.3rem; }
+
+  table.calc-cards tfoot tr {
+    display: block;
+    background: var(--surface);
+    border: 1px solid var(--rule-strong);
+    padding: 0.9rem 1rem;
+    margin: 0.25rem 0 0;
+  }
+  table.calc-cards tfoot td {
+    display: block;
+    width: 100%;
+    border: 0;
+    padding: 0.2rem 0;
+    white-space: normal;
+  }
+  table.calc-cards tfoot td:first-child { display: none; }
+  #total {
+    display: block;
+    font-size: 1.45rem;
+    margin-top: 0.35rem;
+    white-space: nowrap;
+  }
+}
+
+@media print {
+  .toc-toggle, .back-to-top,
+  .tbl-scroll-outer.is-scrollable::after,
+  .fig-scroll-outer.is-scrollable::after { display: none !important; }
+  nav > a { display: inline; }
+  table.stack-cards, table.stack-cards tbody, table.stack-cards tfoot,
+  table.calc-cards, table.calc-cards tbody, table.calc-cards tfoot { display: table; }
+  table.stack-cards thead, table.calc-cards thead { display: table-header-group; }
+  table.stack-cards tr, table.calc-cards tr { display: table-row; border: 0; margin: 0; padding: 0; }
+  table.stack-cards td, table.stack-cards th,
+  table.calc-cards td, table.calc-cards th { display: table-cell; }
+  table.stack-cards td::before, table.stack-cards th::before,
+  table.calc-cards td::before { content: none; }
+  .tbl-scroll table { display: table; width: 100%; }
+}
+</style>
+
+<script id="mobile-opt-js">
+(function () {
+  var MQ = window.matchMedia('(max-width: 767px)');
+
+  function recChart(type, args) {
+    if (window.__redrawing) return;
+    var a = window.__chartCalls = window.__chartCalls || [];
+    var id = args[0];
+    var i = a.findIndex(function (x) { return x[0] === type && x[1] === id; });
+    var row = [type].concat([].slice.call(args));
+    if (i >= 0) a[i] = row; else a.push(row);
+  }
+  window.__recChart = recChart;
+
+  function closest(el, sel) {
+    if (el.closest) return el.closest(sel);
+    while (el && el.nodeType === 1) {
+      if (el.matches && el.matches(sel)) return el;
+      el = el.parentElement;
+    }
+    return null;
+  }
+
+  function headerCells(table) {
+    var headerRow = table.querySelector('thead tr');
+    if (!headerRow) {
+      var first = table.querySelector('tr');
+      if (first && first.querySelector('th')) {
+        first.classList.add('stack-header');
+        headerRow = first;
+      }
+    }
+    if (!headerRow) return { row: null, headers: [] };
+    var headers = [];
+    var col = 0;
+    [].forEach.call(headerRow.children, function (th) {
+      var span = parseInt(th.getAttribute('colspan') || '1', 10);
+      var text = (th.innerText || th.textContent || '').replace(/\s+/g, ' ').trim();
+      for (var s = 0; s < span; s++) headers[col++] = text;
+    });
+    return { row: headerRow, headers: headers };
+  }
+
+  function labelRow(tr, headers) {
+    var col = 0;
+    [].forEach.call(tr.children, function (td) {
+      var span = parseInt(td.getAttribute('colspan') || '1', 10);
+      var labels = [];
+      for (var s = 0; s < span; s++) {
+        if (headers[col + s] && labels.indexOf(headers[col + s]) < 0) labels.push(headers[col + s]);
+      }
+      if (labels.length && !td.getAttribute('data-label')) td.setAttribute('data-label', labels.join(' / '));
+      col += span;
+    });
+  }
+
+  function labelTable(table) {
+    var info = headerCells(table);
+    if (!info.headers.length) return info;
+    var rows = table.querySelectorAll('tbody tr, tfoot tr, :scope > tr');
+    [].forEach.call(rows, function (tr) {
+      if (tr.classList.contains('stack-header') || closest(tr, 'thead')) return;
+      labelRow(tr, info.headers);
+    });
+    return info;
+  }
+
+  function isKvTable(headers) {
+    if (!headers || headers.length < 2 || headers.length > 3) return false;
+    var h0 = (headers[0] || '').toLowerCase().trim();
+    var h1 = (headers[1] || '').toLowerCase().trim();
+    var hLast = (headers[headers.length - 1] || '').toLowerCase().trim();
+    var key = /^(field|item|measure|metric|term|topic|category|person|name)$/.test(h0);
+    var val = /^(value|finding|role|description|content)$/.test(h1);
+    var src = /source/.test(hLast);
+    return (key && val) || (key && src);
+  }
+
+  function isSrcLabel(label) {
+    var l = (label || '').toLowerCase().trim();
+    return /source\s*\/\s*tag/.test(l) || /^source$/.test(l) || /^source \/ tag$/.test(l);
+  }
+
+  function markSrcCells(table) {
+    var rows = table.querySelectorAll('tbody tr, :scope > tr');
+    [].forEach.call(rows, function (tr) {
+      if (tr.classList.contains('stack-header') || closest(tr, 'thead')) return;
+      [].forEach.call(tr.children, function (td, i) {
+        if (i === 0) td.classList.add('card-title');
+        var lab = td.getAttribute('data-label') || '';
+        if (i > 0 && isSrcLabel(lab)) td.classList.add('card-src');
+      });
+    });
+  }
+
+  function isScrollTable(table, headers, cols, rows) {
+    if (table.id === 't_cype' || table.id === 't_players') return true;
+    if (table.id === 'calc-table' || table.querySelector('input')) return false;
+    var h = headers.join(' | ').toLowerCase();
+    if (h.indexOf('rank') >= 0 && h.indexOf('lever') >= 0) return false;
+    if (h.indexOf('year done') >= 0 && h.indexOf('project') >= 0 && cols >= 6) return true;
+    if (headers[0] === 'Year' && cols >= 6) return true;
+    return false;
+  }
+
+  function wrapScroll(table) {
+    if (closest(table, '.tbl-scroll')) return closest(table, '.tbl-scroll-outer') || table.parentElement;
+    var already = closest(table, '.tblwrap');
+    var inner = already || table;
+    var outer = document.createElement('div');
+    outer.className = 'tbl-scroll-outer';
+    var wrap = document.createElement('div');
+    wrap.className = 'tbl-scroll';
+    wrap.setAttribute('tabindex', '0');
+    wrap.setAttribute('role', 'region');
+    var cap = table.id === 't_players' ? 'Players table' : table.id === 't_cype' ? 'CYPE prices' : 'Table';
+    wrap.setAttribute('aria-label', cap);
+    inner.parentNode.insertBefore(outer, inner);
+    wrap.appendChild(inner);
+    outer.appendChild(wrap);
+    table.classList.add('is-scroll-table');
+    function sync() {
+      var can = wrap.scrollWidth > wrap.clientWidth + 2;
+      outer.classList.toggle('is-scrollable', can);
+      outer.classList.toggle('at-end', can && wrap.scrollLeft + wrap.clientWidth >= wrap.scrollWidth - 2);
+    }
+    wrap.addEventListener('scroll', sync, { passive: true });
+    window.addEventListener('resize', sync);
+    setTimeout(sync, 0);
+    setTimeout(sync, 400);
+    return outer;
+  }
+
+  function enhanceTables() {
+    var tables = document.querySelectorAll('table');
+    [].forEach.call(tables, function (table) {
+      if (table.getAttribute('data-mobile-opt') === '1') {
+        if (table.classList.contains('is-scroll-table') || table.id === 't_players' || table.id === 't_cype') wrapScroll(table);
+        return;
+      }
+      table.setAttribute('data-mobile-opt', '1');
+      var info = labelTable(table);
+      var headers = info.headers;
+      var cols = headers.length || (table.querySelector('tr') ? table.querySelector('tr').children.length : 0);
+      var rows = table.querySelectorAll('tbody tr, :scope > tr').length;
+      if (table.id === 'calc-table' || (table.querySelector('input') && closest(table, '#calculator'))) {
+        table.classList.add('calc-cards');
+        return;
+      }
+      if (isScrollTable(table, headers, cols, rows)) {
+        wrapScroll(table);
+        return;
+      }
+      if (cols >= 3) {
+        table.classList.add('stack-cards');
+        if (isKvTable(headers)) table.classList.add('stack-kv');
+        markSrcCells(table);
+      }
+    });
+  }
+
+  function enhanceNav() {
+    var nav = document.querySelector('nav');
+    if (!nav || nav.getAttribute('data-mobile-opt') === '1') return;
+    nav.setAttribute('data-mobile-opt', '1');
+    var btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'toc-toggle';
+    btn.setAttribute('aria-expanded', 'false');
+    var existing = nav.querySelector('b');
+    if (existing && /content/i.test(existing.textContent || '')) {
+      btn.textContent = existing.textContent;
+      existing.replaceWith(btn);
+    } else {
+      btn.textContent = 'Contents';
+      nav.insertBefore(btn, nav.firstChild);
+    }
+    btn.addEventListener('click', function () {
+      var open = nav.classList.toggle('toc-open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    [].forEach.call(nav.querySelectorAll('a'), function (a) {
+      a.addEventListener('click', function () {
+        nav.classList.remove('toc-open');
+        btn.setAttribute('aria-expanded', 'false');
+      });
+    });
+    document.addEventListener('click', function (e) {
+      if (!nav.classList.contains('toc-open')) return;
+      if (!nav.contains(e.target)) {
+        nav.classList.remove('toc-open');
+        btn.setAttribute('aria-expanded', 'false');
+      }
+    });
+  }
+
+  function addBackToTop() {
+    if (document.querySelector('.back-to-top')) return;
+    var btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'back-to-top';
+    btn.textContent = 'Back to top';
+    btn.addEventListener('click', function () {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+    document.body.appendChild(btn);
+    function sync() {
+      btn.classList.toggle('show', window.scrollY > 700);
+    }
+    window.addEventListener('scroll', sync, { passive: true });
+    sync();
+  }
+
+  function enhanceInputs() {
+    [].forEach.call(document.querySelectorAll('input[type="number"]'), function (el) {
+      if (!el.getAttribute('inputmode')) el.setAttribute('inputmode', 'decimal');
+      if (!el.getAttribute('enterkeyhint')) el.setAttribute('enterkeyhint', 'done');
+      var next = el.nextSibling;
+      if (next && next.nodeType === 3 && /[%€]/.test(next.textContent) && (!el.parentElement || !el.parentElement.classList.contains('input-suffix'))) {
+        var wrap = document.createElement('span');
+        wrap.className = 'input-suffix';
+        el.parentNode.insertBefore(wrap, el);
+        wrap.appendChild(el);
+        wrap.appendChild(next);
+      }
+    });
+    var calcP = document.querySelector('.calc > p');
+    if (calcP && !calcP.querySelector('.calc-presets')) {
+      var btns = [].slice.call(calcP.querySelectorAll('button'));
+      if (btns.length) {
+        var row = document.createElement('div');
+        row.className = 'calc-presets';
+        btns[0].parentNode.insertBefore(row, btns[0]);
+        btns.forEach(function (b) { row.appendChild(b); });
+      }
+    }
+  }
+
+  function wrapFigures() {
+    [].forEach.call(document.querySelectorAll('svg'), function (svg) {
+      if (closest(svg, '.chart, .vc, .fig-scroll, .tbl-scroll, .legend')) return;
+      var vb = svg.getAttribute('viewBox');
+      if (!vb) return;
+      var parts = vb.trim().split(/[\s,]+/);
+      var vw = parseFloat(parts[2] || '0');
+      if (vw < 600) return;
+      var outer = document.createElement('div');
+      outer.className = 'fig-scroll-outer';
+      var wrap = document.createElement('div');
+      wrap.className = 'fig-scroll';
+      wrap.setAttribute('tabindex', '0');
+      wrap.setAttribute('role', 'region');
+      wrap.setAttribute('aria-label', svg.getAttribute('aria-label') || 'Diagram');
+      svg.parentNode.insertBefore(outer, svg);
+      wrap.appendChild(svg);
+      outer.appendChild(wrap);
+      var min = Math.max(vw, 880);
+      svg.style.minWidth = min + 'px';
+      svg.style.width = min + 'px';
+      svg.style.height = 'auto';
+      svg.style.maxWidth = 'none';
+      function sync() {
+        var can = wrap.scrollWidth > wrap.clientWidth + 2;
+        outer.classList.toggle('is-scrollable', can);
+        outer.classList.toggle('at-end', can && wrap.scrollLeft + wrap.clientWidth >= wrap.scrollWidth - 2);
+      }
+      wrap.addEventListener('scroll', sync, { passive: true });
+      window.addEventListener('resize', sync);
+      setTimeout(sync, 0);
+      setTimeout(sync, 400);
+    });
+    [].forEach.call(document.querySelectorAll('.vc, .chart'), function (el) {
+      if (closest(el, '.fig-scroll-outer, .tbl-scroll-outer')) return;
+      if (el.parentElement && el.parentElement.classList.contains('fig-scroll-outer')) return;
+      var outer = document.createElement('div');
+      outer.className = 'fig-scroll-outer';
+      el.parentNode.insertBefore(outer, el);
+      outer.appendChild(el);
+      function sync() {
+        var can = el.scrollWidth > el.clientWidth + 2;
+        outer.classList.toggle('is-scrollable', can);
+        outer.classList.toggle('at-end', can && el.scrollLeft + el.clientWidth >= el.scrollWidth - 2);
+      }
+      el.addEventListener('scroll', sync, { passive: true });
+      window.addEventListener('resize', sync);
+      setTimeout(sync, 0);
+      setTimeout(sync, 600);
+    });
+  }
+
+  function hookDynamicTables() {
+    if (typeof window.renderPlayers === 'function') {
+      var orig = window.renderPlayers;
+      window.renderPlayers = function () {
+        orig.apply(this, arguments);
+        var t = document.getElementById('t_players');
+        if (t) {
+          t.removeAttribute('data-mobile-opt');
+          enhanceTables();
+        }
+      };
+    }
+  }
+
+  function init() {
+    enhanceNav();
+    enhanceTables();
+    enhanceInputs();
+    wrapFigures();
+    addBackToTop();
+    hookDynamicTables();
+  }
+
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
+  else init();
+})();
+</script>
+</head><body>
 <header><h1>Taller Aluco Godi: growth and margin opportunities, 2027–2028</h1>
 <p class="note">Taller Aluco Godi SA · CIF A28516391 · Valdemoro (Madrid) · prepared 3 Dec 2026 (CET) · money in EUR, excluding VAT unless stated · metric units. Tags: <span class="tag tag-confirmed">confirmed</span> a source states it; <span class="tag tag-likely">likely</span> strong signals; <span class="tag tag-inferred">inferred</span> our calculation from sourced facts; <span class="tag tag-assumption">assumption</span> a working number to replace with company data.</p><nav><a href="#summary">Summary</a><a href="#baseline">Today</a><a href="#flow">Project flow</a><a href="#ranking">Ranking</a><a href="#levers">Levers</a><a href="#totals">Totals</a><a href="#calculator">Calculator</a><a href="#roadmap">Roadmap</a><a href="#kpis">KPIs</a><a href="#gaps">Data gaps</a><a href="#sources">Sources</a></nav></header>
 <main><section id="summary"><h2>1. Summary</h2>
