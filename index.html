@@ -30,7 +30,7 @@ nav .lang-toggle{margin:0 0 var(--s3,12px);align-self:start;justify-self:start;g
 .lang-toggle button:hover:not([aria-pressed="true"]){color:var(--ink,#16202A)}
 html[lang="es"] table.calc-cards tbody td:nth-child(4)::before{content:"€/año"}
 html[lang="es"] .flow-diagram:not(:has(.flow-stack))::after{content:"Deslice para ver las diez fases →"}
-</style><script id="i18n-dict" type="application/json">{"d":{"1":"Informes Ventana","2":"Taller Aluco Godi SA: informe de empresa","3":"Registro, propiedad, plantilla, instalaciones, finanzas, proyectos, clientes, proveedores, situación legal y captación de obra","4":"{1}Abrir informe{/1}","5":"Taller Aluco Godi: oportunidades de crecimiento y margen 2027–2028","6":"18 palancas cuantificadas, calculadora y hoja de ruta","7":"Ventanas de aluminio: Europa y España","8":"Tamaño de mercado, materiales, cadena de valor, actores, comercio exterior, precios, normativa y tecnología"},"t":{"Contents":"Índice","Back to top":"Volver arriba","Players table":"Tabla de actores","CYPE prices":"Precios CYPE","Table":"Tabla","Diagram":"Diagrama","Project flow":"Flujo de proyecto","off":"desactivado","Language":"Idioma","{1} logo":"Logotipo de {1}"}}</script><script id="i18n-rt">(function(){
+</style><script id="i18n-dict" type="application/json">{"d": {"1": "Informes de Taller Aluco Godi", "2": "Taller Aluco Godi SA: situación del negocio, cartera de obra y mercado", "3": "Análisis con fuentes públicas a 3 de diciembre de 2026: sociedad, plantilla, nave y maquinaria, sistemas y marcado CE, constructoras, obras, proveedores, obra pública, cuentas, cobros, ayudas y litigios.", "4": "{1}Abrir informe{/1}", "5": "Oportunidades de crecimiento y margen para Taller Aluco Godi SA (2027–2028)", "6": "18 medidas cuantificadas con un escenario base de ~275 k€/año en 2028, junto con calculadora, calendario de 0 a 24 meses e indicadores de seguimiento.", "7": "El mercado de ventanas y puertas de aluminio en Europa y España", "8": "Tamaño del mercado, materiales, cadena de valor, empresas, comercio exterior, precios, normativa y tecnología en Europa y España."}, "t": {"Contents": "Índice", "Back to top": "Volver arriba", "Players table": "Tabla de actores", "CYPE prices": "Precios CYPE", "Table": "Tabla", "Diagram": "Diagrama", "Project flow": "Flujo de proyecto", "off": "desactivado", "Language": "Seleccionar idioma", "{1} logo": "Logotipo de {1}"}}</script><script id="i18n-rt">(function(){
 var LET=/[A-Za-zÀ-ɏ]/;
 var DICT=null;
 function dict(){
@@ -192,11 +192,17 @@ body{margin:0;font-family:var(--sans);line-height:1.55;color:var(--ink);backgrou
 @media (max-width:560px){.card{grid-template-columns:1fr}.card .go{grid-column:1;grid-row:auto;margin-top:8px}}
 html.i18n-wait body{visibility:hidden}
 </style>
-</head>
+<style>
+html.es-edition main > section > h2 + .kpis{margin-top:var(--s4)}
+html.es-edition main p.lead{font-size:1.08em}
+html.es-edition main h4{scroll-margin-top:80px}
+html:not([lang="es"]) .es-only{display:none!important}
+html.es-edition .es-anchor{display:block;height:0;scroll-margin-top:80px}
+.hero .lede{margin:.6rem 0 0;color:var(--muted,#555);max-width:44rem}</style></head>
 <body>
 <div class="wrap">
 <div class="bar" data-lang-slot=""></div>
-<header class="hero"><h1 data-i="1">Ventana reports</h1></header>
+<header class="hero"><h1 data-i="1">Ventana reports</h1><p class="es-only lede">Tres informes sobre la situación de Taller Aluco Godi SA, las medidas de crecimiento y margen para 2027–2028 y el mercado de ventanas y puertas de aluminio.</p></header>
 <ol class="cards">
 <li><a class="card" href="aluco-godi-company-report.html"><span class="num">01</span><h2 data-i="2">Taller Aluco Godi SA: company report</h2><p data-i="3">Registry, ownership, people, plant, finances, projects, customers, suppliers, legal, how work is won</p><span class="i18n-run" data-i="4"><span class="go">Open report</span></span></a></li>
 <li><a class="card" href="aluco-godi-opportunities.html"><span class="num">02</span><h2 data-i="5">Taller Aluco Godi: growth and margin opportunities 2027–2028</h2><p data-i="6">18 quantified levers, calculator, roadmap</p><span class="i18n-run" data-i="4"><span class="go">Open report</span></span></a></li>
